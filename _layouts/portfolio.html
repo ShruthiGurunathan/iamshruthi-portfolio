@@ -6147,7 +6147,7 @@ document.addEventListener('DOMContentLoaded',function(){
 <script id="archive-flip-interaction">document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('.archive-flip-card').forEach(function(card){card.addEventListener('click',function(){const flipped=card.classList.toggle('is-flipped');card.setAttribute('aria-pressed',String(flipped));});});});</script>
 <script id="archive-page-router">
 (function(){
- function route(){const archive=location.hash==='#archive-page';document.body.classList.toggle('show-archive-page',archive);if(!document.documentElement.classList.contains('case-view-js'))document.title=archive?'Archive — Shruthi Gurunathan':'Shruthi Gurunathan — Portfolio';if(archive||location.hash==='#home')window.scrollTo(0,0);}
+ function route(){const archive=location.hash==='#archive-page';document.body.classList.toggle('show-archive-page',archive);if(!document.documentElement.classList.contains('case-view-js'))document.title=archive?'Archive — Shruthi Gurunathan':'Shruthi Gurunathan';if(archive||location.hash==='#home')window.scrollTo(0,0);}
  window.addEventListener('hashchange',route);document.addEventListener('DOMContentLoaded',route);
  document.addEventListener('click',function(e){const link=e.target.closest('a');if(!link)return;const href=link.getAttribute('href');if(href==='#top'){document.body.classList.remove('show-archive-page');}else if(href&&href.startsWith('#')&&href!=='#archive-page'){document.body.classList.remove('show-archive-page');}});
 })();
@@ -6398,7 +6398,7 @@ function route() {
      requestVersion++;
      requestedSlug = null;
      frame.srcdoc = '';
-     document.title = 'Shruthi Gurunathan — Portfolio';
+     document.title = 'Shruthi Gurunathan';
      const target = document.getElementById(location.hash.slice(1) || 'top');
      requestAnimationFrame(() => target?.scrollIntoView());
    }
