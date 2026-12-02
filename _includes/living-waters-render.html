@@ -14,6 +14,19 @@ document.addEventListener('DOMContentLoaded', () => {
     const revised = page.importNode(content, true);
     sections[0].before(...revised.children);
     sections.forEach(section => section.remove());
+
+    const video = page.querySelector('video[aria-labelledby="living-waters-walkthrough-label"]');
+    if (!video) return;
+
+    video.muted = true;
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) {
+        video.play().catch(() => {});
+      } else {
+        video.pause();
+      }
+    });
+    observer.observe(video);
   }
   frame.addEventListener('load', renderProposal);
   renderProposal();
