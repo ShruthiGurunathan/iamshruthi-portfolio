@@ -102,6 +102,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
   .case_study_pagination .large-button{font-size:22px}
   .case_study_pagination .pagination_arrow_svg:is(.left,.right){width:10vw}
 }
+@media (hover:hover) and (pointer:fine) {html,body,body * {cursor:none!important}}
 </style>
 </head>
 <body>
@@ -135,6 +136,12 @@ new ResizeObserver(() => {
 (()=>{const image=document.querySelector('.health-opening-image');if(!image)return;const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;let scheduled=false;
 function draw(){scheduled=false;let top=image.parentElement.getBoundingClientRect().top,vh=innerHeight;try{if(frameElement){top+=frameElement.getBoundingClientRect().top;vh=parent.innerHeight;}}catch(_){}const p=Math.max(0,Math.min(1,(vh-top)/(vh*.85)));image.style.transform='scale('+(reduced?1:.6+.4*p)+')';}
 function update(){if(!scheduled){scheduled=true;requestAnimationFrame(draw)}}addEventListener('scroll',update,{passive:true});addEventListener('resize',update);try{parent.addEventListener('scroll',update,{passive:true});parent.addEventListener('resize',update);}catch(_){}image.addEventListener('load',update);draw();})();
+</script>
+<script id="forward-portfolio-pointer">
+(()=>{if(!matchMedia('(hover:hover) and (pointer:fine)').matches)return;
+const interactive='a,button,[role="button"],.w-lightbox';
+function send(e){parent.postMessage({type:'llw-portfolio-pointer',event:e.type,x:e.clientX,y:e.clientY,buttons:e.buttons,button:e.button,interactive:!!e.target.closest?.(interactive),circular:!!e.target.closest?.('img,figure,.w-lightbox')},'*');}
+for(const type of ['mousemove','mouseover','mousedown','mouseup'])document.addEventListener(type,send,{passive:true});})();
 </script>
 </body>
 </html>
