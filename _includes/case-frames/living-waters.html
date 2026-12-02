@@ -35,7 +35,7 @@ h1, h2, h3, p { margin: 0; }
 .discipline-tags li { border: 1px solid currentColor; border-radius: 50px; padding:.5em .6em;letter-spacing:.1em; font: italic 400 14px/1.25 "Xanh Mono", Georgia, serif; }
 .subtitle { max-width:50vw;margin:48px 0 10px;font-weight:300; font-size:28px; line-height: 1.2; }
 .casestudy_arrow { display: block; width: calc(50% + (100vw - 100%) / 2); margin:calc(var(--llw-vh, 1vh) * 6) 0 calc(var(--llw-vh, 1vh) * 6) -6vw; }
-.health-opening-image { display: block; width: 100%; height: auto; border-radius: var(--case-media-radius);  transform-origin: center; margin: 0 0 56px; }
+.health-opening-image { display: block; width: 100%; height: auto; border-radius: var(--case-media-radius); transform: scale(.6); transform-origin: center; margin: 0 0 56px; }
 .full-width-content { margin-inline: -6vw; }
 .copy-block { margin-left: auto; max-width: 560px; }
 .eyebrow { font: italic 400 24px/1.1 "Xanh Mono",Georgia,serif; margin-bottom: 10px; }
@@ -102,9 +102,6 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
   .case_study_pagination .large-button{font-size:22px}
   .case_study_pagination .pagination_arrow_svg:is(.left,.right){width:10vw}
 }
-  .water-site-cover { margin-block: 0 clamp(32px, 5vw, 64px); }
-  .water-site-cover .health-opening-image { margin-bottom: 0; }
-  .water-site-cover figcaption { padding: 12px 6vw 0; font-size: 14px; }
 </style>
 </head>
 <body>
@@ -116,10 +113,9 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
   <path d="M0 .5h686a33 33 0 0 1 33 33V120" stroke="currentColor"/>
   <path d="m716 119 3 5 3-5z" fill="currentColor"/>
 </svg>
-<figure class="full-width-content water-site-cover">
-  <img class="health-opening-image" src="https://iamshruthi.com/assets/living-waters-cover-drawing.webp" width="2156" height="729" alt="Wide project drawing of the Living Waters fountain and interaction pads within the waterfront plaza">
-  <figcaption>Living Waters · Waterfront installation concept</figcaption>
-</figure>
+<div class="full-width-content">
+  <img class="health-opening-image" src="https://iamshruthi.com/assets/living-waters-marquee.webp?v=centred-title" width="1440" height="970" alt="Living Waters case study cover showing the proposed interactive waterfront installation">
+</div>
 <div class="copy-block"><h3 class="eyebrow">about</h3>
 <p class="body-copy-small">At Sydney Fish Market, people move quickly between the market and the waterfront. We explored how a public installation could give them a reason to pause, with enough room to watch, join in or keep walking. I helped develop the experience and used prototype feedback to refine how visitors would find, use and understand the interaction pads.</p>
 <p class="body-copy-small">Public installation concept · Blackwattle Bay, Sydney · 2026</p></div>
@@ -135,6 +131,11 @@ new ResizeObserver(() => {
 }).observe(page);
 </script>
 
+<script id="health-parent-scroll-motion">
+(()=>{const image=document.querySelector('.health-opening-image');if(!image)return;const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;let scheduled=false;
+function draw(){scheduled=false;let top=image.parentElement.getBoundingClientRect().top,vh=innerHeight;try{if(frameElement){top+=frameElement.getBoundingClientRect().top;vh=parent.innerHeight;}}catch(_){}const p=Math.max(0,Math.min(1,(vh-top)/(vh*.85)));image.style.transform='scale('+(reduced?1:.6+.4*p)+')';}
+function update(){if(!scheduled){scheduled=true;requestAnimationFrame(draw)}}addEventListener('scroll',update,{passive:true});addEventListener('resize',update);try{parent.addEventListener('scroll',update,{passive:true});parent.addEventListener('resize',update);}catch(_){}image.addEventListener('load',update);draw();})();
+</script>
 </body>
 </html>
 {%- endcapture -%}{%- assign frame_fragments = living_waters_frame | split: '@@CASE_FOOTER@@' -%}
