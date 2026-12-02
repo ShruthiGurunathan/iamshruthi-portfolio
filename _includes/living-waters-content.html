@@ -20,8 +20,8 @@
         .water-content .water-copy-block > :last-child { margin-bottom: 0; }
         .water-content .water-cards.water-evidence { grid-template-columns: repeat(2,minmax(0,1fr)); }
         .water-content .water-evidence h3 { margin-top: 0; }
-        .water-content .water-testing-photo { aspect-ratio: 4 / 3; display: grid; place-items: center; overflow: hidden; }
-        .water-content .water-testing-photo img { width: 100%; height: 100%; object-fit: contain; }
+        .water-content .water-testing-photo { position: relative; width: 100%; aspect-ratio: 16 / 10; overflow: hidden; }
+        .water-content .water-figure .water-testing-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
         .water-content .water-testing-copy { margin: 12px 0 0; }
         .water-content .water-evidence figure { margin: 0; }
         .water-content .water-map { align-items: center; }
