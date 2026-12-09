@@ -1,7 +1,7 @@
 {%- capture footer_reference -%}{%- include case-frames/harmony-sync.html -%}{%- endcapture -%}
 {%- assign footer_start = '&lt;div class=&quot;case_study_pagination&quot;&gt;' -%}
 {%- assign footer_markup = footer_reference | split: footer_start | last | split: '&lt;/main&gt;' | first -%}
-{%- assign footer_markup = footer_markup | replace: 'lives-lived-well', 'nutripaw' | replace: 'Previous case study: Lives Lived Well', 'Previous case study: NutriPaw' | replace: 'trollect', 'lives-lived-well' | replace: 'Next case study: Trollect', 'Next case study: Lives Lived Well' -%}
+{%- assign footer_markup = footer_markup | replace: 'lives-lived-well', 'department-of-health' | replace: 'Previous case study: Lives Lived Well', 'Previous case study: Department of Health' | replace: 'trollect', 'nutripaw' | replace: 'Next case study: Trollect', 'Next case study: NutriPaw' -%}
 {%- capture living_waters_frame -%}
 <!doctype html>
 <html lang="en">
@@ -107,7 +107,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 </head>
 <body>
 <main class="page-wrap">
-<section class="case-study-hero"><h1><span>03</span>Living Waters</h1>
+<section class="case-study-hero"><h1><span>02</span>Living Waters</h1>
 <ul class="discipline-tags"><li>Experience Design</li><li>Interaction Design</li><li>Prototyping</li></ul>
 <h2 class="subtitle">A public installation concept that invites visitors to pause and play together at Sydney Fish Market.</h2></section>
 <svg class="casestudy_arrow" viewBox="0 0 722 124" fill="none" aria-hidden="true" focusable="false">
@@ -118,7 +118,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
   <img class="health-opening-image" src="https://iamshruthi.com/assets/living-waters-marquee.webp?v=centred-title" width="1440" height="970" alt="Living Waters case study cover showing the proposed interactive waterfront installation">
 </div>
 <div class="copy-block"><h3 class="eyebrow">about</h3>
-<p class="body-copy-small">At Sydney Fish Market, people move quickly between the market and the waterfront. We explored how a public installation could give them a reason to pause, with enough room to watch, join in or keep walking. I helped develop the experience and used prototype feedback to refine how visitors would find, use and understand the interaction pads.</p>
+<p class="body-copy-small">We designed an interactive fountain that gives Sydney Fish Market visitors a reason to pause. In prototype testing, joining others felt easier than working out where to start. I helped develop the concept, analysed the feedback and created storyboards and visuals to show how clearer cues could invite people onto the pads.</p>
 <p class="body-copy-small">Public installation concept · Blackwattle Bay, Sydney · 2026</p></div>
 <div class="section-marquee" aria-hidden="true"><div class="section-marquee-track"><div><span class="section-marquee-item"><i>01</i> the experience <span>⟶</span></span><span class="section-marquee-item"><i>02</i> prototype testing <span>⟶</span></span><span class="section-marquee-item"><i>03</i> design refinements <span>⟶</span></span></div><div><span class="section-marquee-item"><i>01</i> the experience <span>⟶</span></span><span class="section-marquee-item"><i>02</i> prototype testing <span>⟶</span></span><span class="section-marquee-item"><i>03</i> design refinements <span>⟶</span></span></div></div></div>
 {% include living-waters-content.html %}
@@ -147,3 +147,4 @@ for(const type of ['mousemove','mouseover','mousedown','mouseup'])document.addEv
 </html>
 {%- endcapture -%}{%- assign frame_fragments = living_waters_frame | split: '@@CASE_FOOTER@@' -%}
 {{- frame_fragments.first | escape -}}{{- footer_start -}}{{- footer_markup -}}{{- frame_fragments.last | escape -}}
+
