@@ -5843,16 +5843,17 @@ body.show-llw-page main>.portfolio-top-row{display:flex!important;}
   body header.nav nav.mobile {
     padding:clamp(34px,5svh,50px) 24px max(32px,env(safe-area-inset-bottom))!important;
     background:var(--mobile-menu-surface,#ecc0aa)!important;
-    --mobile-menu-text:#512716;
     gap:clamp(9px,2vw,16px)!important;clip-path:inset(0 0 100% 0);
   }
   body header.nav nav.mobile.open {clip-path:inset(0)}
   body header.nav nav.mobile a {font-size:clamp(37px,12vw,72px)!important;line-height:1.04!important;padding:clamp(8px,1.4svh,15px) 15px!important}
-  :root[data-active-theme="olive"] body header.nav nav.mobile {--mobile-menu-surface:#d6dcb8;--mobile-menu-text:#343920}
-  :root[data-active-theme="plum"] body header.nav nav.mobile {--mobile-menu-surface:#e8c8d8;--mobile-menu-text:#48263b}
-  :root[data-active-theme="blue"] body header.nav nav.mobile {--mobile-menu-surface:#add1e5;--mobile-menu-text:#20394a}
-  body header.nav nav.mobile a,body.v187-menu-open header.nav .hamb i {color:var(--mobile-menu-text)!important}
-  body.v187-menu-open header.nav .hamb i {background:var(--ink)!important}
+  body header.nav {--mobile-menu-text:#512716}
+  :root[data-active-theme="olive"] body header.nav {--mobile-menu-surface:#d6dcb8;--mobile-menu-text:#343920}
+  :root[data-active-theme="plum"] body header.nav {--mobile-menu-surface:#e8c8d8;--mobile-menu-text:#48263b}
+  :root[data-active-theme="blue"] body header.nav {--mobile-menu-surface:#add1e5;--mobile-menu-text:#20394a}
+  body header.nav nav.mobile a {color:var(--mobile-menu-text)!important}
+  body header.nav nav.mobile :focus-visible,body.v187-menu-open header.nav .hamb:focus-visible {outline-color:var(--mobile-menu-text)!important}
+  body.v187-menu-open header.nav .hamb i {background:var(--mobile-menu-text)!important}
   body.v187-menu-open header.nav .hamb {position:fixed!important;right:max(8px,env(safe-area-inset-right))!important;top:max(5px,env(safe-area-inset-top))!important}
   body header.nav nav.mobile .v187-menu-swatches {order:1;margin-top:12px!important;gap:clamp(3px,.9vw,6px)!important;padding:4px 5px!important;border:0!important;background:#f3f0e8!important}
   body header.nav nav.mobile .v187-menu-swatches button {width:clamp(27px,8vw,42px)!important;height:clamp(27px,8vw,42px)!important;min-width:0!important;min-height:0!important}
