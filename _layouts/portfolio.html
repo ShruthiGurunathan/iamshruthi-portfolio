@@ -5685,10 +5685,14 @@ section#about.intro .about-then-and-now{cursor:pointer;outline-offset:10px;}
 section#about.intro .about-then-and-now .v18-profile-only img.about-adult-photo{width:240%!important;height:240%!important;left:50%!important;top:50%!important;right:auto!important;bottom:auto!important;object-fit:cover!important;object-position:center!important;transform:translate(-50%,-50%) rotate(5deg)!important;opacity:1!important;transition:opacity .3s;}
 section#about.intro .about-then-and-now .v18-profile-only img.about-child-photo{opacity:0!important;transition:opacity .3s;}
 section#about.intro .about-then-and-now figcaption{opacity:0;transition:opacity .3s;}
-section#about.intro .about-then-and-now:is(:hover,:focus-visible,.show-childhood) .v18-profile-only img.about-adult-photo{opacity:0!important;}
-section#about.intro .about-then-and-now:is(:hover,:focus-visible,.show-childhood) .v18-profile-only img.about-child-photo{opacity:1!important;}
-section#about.intro .about-then-and-now:is(:hover,:focus-visible,.show-childhood) figcaption{opacity:1;}
-@media(hover:none){section#about.intro .about-then-and-now:not(.show-childhood) .v18-profile-only img.about-adult-photo{opacity:1!important;}section#about.intro .about-then-and-now:not(.show-childhood) .v18-profile-only img.about-child-photo{opacity:0!important;}section#about.intro .about-then-and-now:not(.show-childhood) figcaption{opacity:0;}}
+section#about.intro .about-then-and-now.show-childhood .v18-profile-only img.about-adult-photo{opacity:0!important;}
+section#about.intro .about-then-and-now.show-childhood .v18-profile-only img.about-child-photo{opacity:1!important;}
+section#about.intro .about-then-and-now.show-childhood figcaption{opacity:1;}
+@media(hover:hover) and (pointer:fine){
+  section#about.intro .about-then-and-now:not(.portrait-toggled):hover .v18-profile-only img.about-adult-photo{opacity:0!important;}
+  section#about.intro .about-then-and-now:not(.portrait-toggled):hover .v18-profile-only img.about-child-photo{opacity:1!important;}
+  section#about.intro .about-then-and-now:not(.portrait-toggled):hover figcaption{opacity:1;}
+}
 @media(prefers-reduced-motion:reduce){.about-then-and-now img,.about-then-and-now figcaption{transition:none!important;}}
 </style><style id="archive-still-colour-fill-hover">
 body .archive-entry a.archive-brush-loop .archive-brush-hover-fill{fill:var(--ink)!important;stroke:none!important;opacity:0;transition:opacity .22s ease;}
@@ -6364,7 +6368,7 @@ document.addEventListener('DOMContentLoaded',function(){
 </script>
 <script id="archive-row-ordered-masonry-js">
 (()=>{const grid=document.querySelector('#archive .archive-photo-grid');if(!grid)return;let frame;function layout(){cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>{if(!grid.offsetWidth)return;grid.querySelectorAll('.archive-flip-card').forEach(card=>{const inner=card.querySelector('.archive-flip-inner');const h=inner.getBoundingClientRect().height;if(h>0)card.style.setProperty('grid-row','span '+Math.ceil(h+10),'important');});});}grid.querySelectorAll('img').forEach(img=>img.addEventListener('load',layout));new ResizeObserver(layout).observe(grid);window.addEventListener('hashchange',layout);window.addEventListener('resize',layout);new MutationObserver(layout).observe(document.body,{attributes:true,attributeFilter:['class']});layout();})();
-</script><script id="about-portrait-tap-toggle">(()=>{const p=document.querySelector('.about-then-and-now');if(!p)return;function toggle(){const on=p.classList.toggle('show-childhood');p.setAttribute('aria-pressed',String(on));p.setAttribute('aria-label',on?'Show current portrait':'Show childhood photo');}p.addEventListener('click',()=>{if(matchMedia('(hover:none)').matches)toggle();});p.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle();}});})();</script><style id="story-equal-visible-height">
+</script><script id="about-portrait-tap-toggle">(()=>{const p=document.querySelector('.about-then-and-now');if(!p)return;function toggle(){p.classList.add('portrait-toggled');const on=p.classList.toggle('show-childhood');p.setAttribute('aria-pressed',String(on));p.setAttribute('aria-label',on?'Show current portrait':'Show childhood photo');}p.addEventListener('click',toggle);p.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();if(!e.repeat)toggle();}});})();</script><style id="story-equal-visible-height">
 body .clean-story-footer{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:1.2vw!important;padding-inline:1vw!important;box-sizing:border-box!important;overflow:visible!important;}
 body .clean-story-footer>.story-responsive-inner{display:contents!important;}
 body .clean-story-footer .clean-story-text{flex:none!important;display:block!important;width:var(--story-text-width,85vw)!important;height:var(--story-text-height,14vw)!important;min-height:0!important;margin:0!important;padding:0!important;transform:none!important;line-height:1!important;}
