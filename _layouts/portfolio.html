@@ -6719,19 +6719,20 @@ body :is(#portfolio-mobile-navigation,.archive-entry) a.archive-badge:is(:hover,
 }
 </style>
 <style id="mobile-menu-marquee-footer">
-@media(max-width:991px){
 body #hero.freshzero-hero{
-  height:clamp(230px, 69vw, 390px)!important;
+  height:min(
+    calc(clamp(230px, 69vw, 390px) + max(0px, (100vw - 780px) * .95)),
+    max(464px, calc(100svh - 197px))
+  )!important;
   min-height:0!important;
 }
 body #hero .freshzero-lockup.exact-user-svg-lockup{
   width:clamp(92%, calc(100% - (992px - 100vw) * .05), 100%)!important;
   height:auto!important;
   left:50%!important;
-  top:50%!important;
+  top:max(calc(44% - 28.56px), calc(50% - max(0px, (100vw - 600px) * .16)))!important;
   transform:translate(-50%, -50%)!important;
 }
-} 
 @media(max-width:991px){
   body header.nav .hamb,body.v187-menu-open header.nav .hamb{
     display:grid!important;place-content:center!important;gap:5px;position:relative!important;inset:auto!important;
