@@ -6682,25 +6682,23 @@ const cursorProxy=document.createElement('span');cursorProxy.id='llw-pointer-pro
 window.addEventListener('message',e=>{if(e.source!==frame.contentWindow||e.data?.type!=='llw-portfolio-pointer'||!active)return;const d=e.data;if(!['mousemove','mouseover','mousedown','mouseup'].includes(d.event)||!Number.isFinite(d.x)||!Number.isFinite(d.y))return;document.body.classList.remove('v167-over-case');const rect=frame.getBoundingClientRect();cursorProxy.className=d.circular?'llw-pointer-proxy image-art':'llw-pointer-proxy';if(d.interactive)cursorProxy.setAttribute('role','button');else cursorProxy.removeAttribute('role');const options={bubbles:true,clientX:rect.left+d.x,clientY:rect.top+d.y,button:d.button||0,buttons:d.buttons||0,view:window};cursorProxy.dispatchEvent(new MouseEvent(d.event,options));if(d.event==='mousemove')cursorProxy.dispatchEvent(new MouseEvent('mouseover',options));document.body.classList.toggle('josie-ref-is-hovering',!!d.interactive);});
 
 window.addEventListener('hashchange',()=>requestAnimationFrame(route));route();})();
-</script><style id="archive-blue-hover-final">body .archive-entry a.archive-shape-link.archive-double-rosette:is(:hover,:focus-visible) svg.archive-double-rosette-edge path.double-shape-outer{fill:var(--hover-accent,#4c7788)!important;stroke:var(--hover-accent,#4c7788)!important}body .archive-entry a.archive-shape-link.archive-double-rosette:is(:hover,:focus-visible) svg.archive-double-rosette-edge path.double-shape-inner{stroke:var(--paper)!important}body .archive-entry a.archive-shape-link.archive-double-rosette:is(:hover,:focus-visible) span.archive-double-rosette-label{color:var(--paper)!important}</style><style id="trollect-uncropped-marquee">.case-marquee .real-mini:has(img[alt="Trollect case study"]){width:max-content!important;height:auto!important;overflow:visible!important;clip-path:none!important;background:transparent!important}.case-marquee .real-mini img[alt="Trollect case study"]{display:block!important;width:auto!important;max-width:none!important;max-height:none!important;aspect-ratio:auto!important;object-fit:contain!important;clip-path:none!important}</style><style id="archive-outline-hover-final">body .archive-entry a.archive-shape-link.archive-double-rosette:is(:hover,:focus-visible) svg.archive-double-rosette-edge path.double-shape-outer{fill:var(--paper)!important;stroke:var(--hover-accent,#4c7788)!important}body .archive-entry a.archive-shape-link.archive-double-rosette:is(:hover,:focus-visible) svg.archive-double-rosette-edge path.double-shape-inner{fill:none!important;stroke:var(--hover-accent,#4c7788)!important}body .archive-entry a.archive-shape-link.archive-double-rosette:is(:hover,:focus-visible) span.archive-double-rosette-label{color:var(--hover-accent,#4c7788)!important}</style><style id="shared-archive-badge">
+</script><style id="trollect-uncropped-marquee">.case-marquee .real-mini:has(img[alt="Trollect case study"]){width:max-content!important;height:auto!important;overflow:visible!important;clip-path:none!important;background:transparent!important}.case-marquee .real-mini img[alt="Trollect case study"]{display:block!important;width:auto!important;max-width:none!important;max-height:none!important;aspect-ratio:auto!important;object-fit:contain!important;clip-path:none!important}</style><style id="shared-archive-badge">
 body :is(#portfolio-mobile-navigation,.archive-entry) a.archive-badge {
-  --archive-badge-ink:#512716;
+  --archive-badge-ink:var(--ink);
   box-sizing:border-box;position:relative!important;display:grid!important;place-items:center!important;
   width:clamp(138px,44vw,216px)!important;height:auto!important;aspect-ratio:1.12!important;
   flex:none;padding:0!important;border:0!important;background:transparent!important;overflow:visible!important;
   min-width:0!important;min-height:0!important;max-width:none!important;max-height:none!important;
   color:var(--archive-badge-ink)!important;text-decoration:none!important;box-shadow:none!important;
 }
-:root[data-active-theme="olive"] body :is(#portfolio-mobile-navigation,.archive-entry) a.archive-badge{--archive-badge-ink:#343920}
-:root[data-active-theme="plum"] body :is(#portfolio-mobile-navigation,.archive-entry) a.archive-badge{--archive-badge-ink:#48263b}
-:root[data-active-theme="blue"] body :is(#portfolio-mobile-navigation,.archive-entry) a.archive-badge{--archive-badge-ink:#20394a}
+body #portfolio-mobile-navigation a.archive-badge{--archive-badge-ink:var(--mobile-menu-text,var(--ink))}
 body :is(#portfolio-mobile-navigation,.archive-entry) a.archive-badge svg.archive-double-rosette-edge{
   position:absolute!important;inset:0!important;width:100%!important;height:100%!important;overflow:visible!important;
   transform:rotate(-12deg) scaleX(1.07)!important;
   filter:drop-shadow(3px 5px 0 color-mix(in srgb,var(--archive-badge-ink) 26%,transparent));
   transition:transform .55s cubic-bezier(.2,.7,.2,1)!important;
 }
-body :is(#portfolio-mobile-navigation,.archive-entry) a.archive-badge .double-shape-outer{fill:#f3f0e8!important;stroke:var(--archive-badge-ink)!important;stroke-width:1.4!important}
+body :is(#portfolio-mobile-navigation,.archive-entry) a.archive-badge .double-shape-outer{fill:var(--paper)!important;stroke:var(--archive-badge-ink)!important;stroke-width:1.4!important}
 body :is(#portfolio-mobile-navigation,.archive-entry) a.archive-badge .double-shape-inner{fill:none!important;stroke:var(--archive-badge-ink)!important;stroke-width:1!important}
 body :is(#portfolio-mobile-navigation,.archive-entry) a.archive-badge>span{
   position:relative!important;margin:0!important;z-index:1;color:var(--archive-badge-ink)!important;
@@ -6754,12 +6752,17 @@ body :is(#portfolio-mobile-navigation,.archive-entry) a.archive-badge:is(:hover,
     transition:clip-path .24s cubic-bezier(.25,.8,.25,1),visibility 0s!important;
   }
 }
+body #work.case-marquee a.mini.real-mini{
+  width:max-content!important;height:auto!important;flex:none!important;
+}
+body #work.case-marquee a.mini.real-mini img{
+  height:clamp(92px,19vw,168px)!important;width:auto!important;max-width:none!important;
+  max-height:none!important;object-fit:contain!important;
+}
+body section#about.intro .intro-copy p{
+  text-align:center!important;
+}
 @media(max-width:767px){
-  body #work.case-marquee a.mini.real-mini{width:max-content!important;height:auto!important;flex:none!important}
-  body #work.case-marquee a.mini.real-mini img{
-    height:clamp(120px,37vw,225px)!important;width:auto!important;max-width:none!important;
-    max-height:none!important;object-fit:contain!important;
-  }
   body #contact .contact-personality{width:100%;max-width:36rem!important;margin-inline:auto!important;text-align:center!important}
   body #contact .contact-personality p:is(.traits,.location-line){text-align:center!important;margin-inline:auto!important}
   body #contact .contact-personality p.traits.traits-natural{
