@@ -5079,7 +5079,9 @@ body,input,textarea,select,button{font-family:neue-haas-grotesk-display,sans-ser
 <style id="exact-case-study-title-values">
 #cases .v54-case-row .v54-case-title h3 .v215-case-name{font-family:neue-haas-grotesk-display,sans-serif!important;font-size:45.36px!important;font-weight:700!important;line-height:45.36px!important;color:var(--ink)!important;}
 #cases .v54-case-row .v54-case-title h3{font-size:45.36px!important;line-height:45.36px!important;}
-#cases .v54-case-row:hover .v54-case-title h3 .v215-case-name{color:var(--paper)!important;}
+@media (min-width:992px) and (hover:hover) and (pointer:fine){
+  #cases .v54-case-row:hover .v54-case-title h3 .v215-case-name{color:var(--paper)!important;}
+}
 </style>
 <style id="footer-dont-be-shy-reference">
 .clean-story-footer{display:grid!important;grid-template-columns:minmax(0,1fr) 12vw!important;column-gap:5.5vw!important;align-items:center!important;width:100%!important;height:18vw!important;min-height:0!important;padding:0 .7vw 0 0!important;border-top:1px solid var(--ink)!important;overflow:hidden!important;}
