@@ -6741,7 +6741,10 @@ body :is(#portfolio-mobile-navigation,.archive-entry) a.archive-badge:is(:hover,
     transform-box:fill-box;
     scale:1.65;
   }
-  #hero .exact-user-hero-svg .hero-intro{transform-origin:left bottom}
+  #hero .exact-user-hero-svg .hero-intro{
+    transform-origin:left bottom;
+    translate:clamp(7px, 2vw, 12px) -5px;
+  }
   #hero .exact-user-hero-svg .hero-greeting{transform-origin:right top}
   #hero .exact-user-hero-svg>path:nth-of-type(n+2){
     stroke:var(--ink);
