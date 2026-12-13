@@ -6815,6 +6815,21 @@ body #work.case-marquee a.mini.real-mini img{
 }
 </style>
 <style id="case-study-pressed-state">
+body #cases .v54-case-row[data-case-page] > .v54-case-title{
+  position:relative!important;z-index:30!important;
+}
+body #cases .v54-case-row[data-case-page] .v54-case-title h3 .v215-case-name{
+  color:var(--ink)!important;opacity:1!important;visibility:visible!important;
+  transition:none!important;
+}
+body #cases .v54-case-row[data-case-page]:is(:hover,:focus-within,:active,[data-opening-case]) .v54-case-title h3 .v215-case-name{
+  background:var(--paper)!important;box-shadow:0 0 0 3px var(--paper)!important;
+  border-radius:2px;
+}
+body #cases .v54-case-row[data-case-page] .v160-hover-image-wrapper{
+  pointer-events:none!important;
+}
+
 body #cases .v54-case-row[data-case-page]:is(:active,[data-opening-case]){
   background:var(--paper)!important;
 }
