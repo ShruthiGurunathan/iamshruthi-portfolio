@@ -6743,18 +6743,15 @@ body :is(#portfolio-mobile-navigation,.archive-entry) a.archive-badge:is(:hover,
     transform-origin:center;
     scale:1.06;
   }
-}
-@media(max-width:600px){
   body #hero .exact-user-hero-svg{overflow:visible}
-  #hero .exact-user-hero-svg :is(.hero-intro,.hero-greeting){transform-box:fill-box}
-  #hero .exact-user-hero-svg .hero-intro{
-    transform-origin:left bottom;
-    scale:1.94;
-  }
-  #hero .exact-user-hero-svg .hero-greeting{
-    transform-origin:right top;
+  #hero .exact-user-hero-svg :is(.hero-intro,.hero-greeting){
+    transform-box:fill-box;
     scale:1.8;
   }
+  #hero .exact-user-hero-svg .hero-intro{transform-origin:left bottom}
+  #hero .exact-user-hero-svg .hero-greeting{transform-origin:right top}
+}
+@media(max-width:600px){
   #hero .exact-user-hero-svg>path:nth-of-type(n+2){
     stroke:var(--ink);
     stroke-width:.3px;
