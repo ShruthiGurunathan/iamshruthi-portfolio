@@ -42,18 +42,29 @@
         width:88%!important;margin:24px auto 16px!important;padding:0!important;text-align:left!important;
       }
       html body .page-wrap .case_study_pagination {
-        display:grid!important;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)!important;
-        align-items:center!important;gap:10px!important;padding:18px 6vw!important;
+        display:grid!important;grid-template-columns:1fr!important;justify-items:center!important;
+        align-items:center!important;gap:clamp(24px,7vw,46px)!important;
+        padding:clamp(14px,4vw,28px) 6vw clamp(18px,5vw,34px)!important;
+        border-block:1px solid currentColor;
       }
-      html body .page-wrap .case_study_pagination .next-case-study {position:relative!important;justify-self:start!important;}
-      html body .page-wrap .case_study_pagination .next-case-study:last-child {justify-self:end!important;}
+      html body .page-wrap .case_study_pagination .next-case-study {
+        position:relative!important;display:grid!important;place-items:center!important;
+        justify-self:center!important;margin:0!important;
+      }
       html body .page-wrap .case_study_pagination .copy-circle svg {
-        display:block!important;width:clamp(46px,15vw,68px)!important;max-width:none!important;height:auto!important;
+        display:block!important;width:clamp(120px,42vw,245px)!important;max-width:none!important;height:auto!important;
       }
-      html body .page-wrap .case_study_pagination .pagination_arrow_svg {width:clamp(19px,6vw,27px)!important;}
+      html body .page-wrap .case_study_pagination .pagination_arrow_svg {
+        position:absolute!important;inset:50% auto auto 50%!important;
+        width:clamp(32px,10vw,58px)!important;transform:translate(-50%,-50%)!important;
+      }
+      html body .page-wrap .case_study_pagination .pagination_arrow_svg.right {
+        transform:translate(-50%,-50%) scaleX(-1)!important;
+      }
       html body .page-wrap .case_study_pagination .large-button {
-        font-size:clamp(14px,4.1vw,19px)!important;line-height:1.1!important;
-        padding:10px 12px!important;white-space:nowrap!important;justify-self:center!important;
+        font-size:clamp(18px,5.4vw,29px)!important;line-height:1.1!important;
+        padding:clamp(10px,2.8vw,16px) clamp(12px,3vw,20px)!important;
+        white-space:nowrap!important;justify-self:center!important;margin:0!important;
       }
     }
 </style>
