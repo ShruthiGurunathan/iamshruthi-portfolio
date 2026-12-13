@@ -6741,15 +6741,19 @@ body :is(#portfolio-mobile-navigation,.archive-entry) a.archive-badge:is(:hover,
   #hero .exact-user-hero-svg > path:first-of-type{
     transform-box:fill-box;
     transform-origin:center;
-    scale:1.035;
+    scale:1.06;
   }
 }
 @media(max-width:600px){
   body #hero .exact-user-hero-svg{overflow:visible}
+  #hero .exact-user-hero-svg :is(.hero-intro,.hero-greeting){transform-box:fill-box}
+  #hero .exact-user-hero-svg .hero-intro{
+    transform-origin:left bottom;
+    scale:1.94;
+  }
   #hero .exact-user-hero-svg .hero-greeting{
-    transform-box:fill-box;
     transform-origin:right top;
-    scale:1.65;
+    scale:1.8;
   }
   #hero .exact-user-hero-svg>path:nth-of-type(n+2){
     stroke:var(--ink);
