@@ -6714,7 +6714,25 @@ body :is(#portfolio-mobile-navigation,.archive-entry) a.archive-badge>span{
   font:italic 400 clamp(24px,7vw,35px)/1 "Xanh Mono",monospace!important;
   letter-spacing:.02em!important;transform:rotate(-7deg)!important;
 }
-body :is(#portfolio-mobile-navigation,.archive-entry) a.archive-badge:is(:hover,:active,:focus-visible) svg.archive-double-rosette-edge{transform:rotate(-2deg) scaleX(1.07)!important}
+@media(prefers-reduced-motion:no-preference){
+  body :is(#portfolio-mobile-navigation,.archive-entry) a.archive-badge:is(:hover,:focus-visible) svg.archive-double-rosette-edge{
+    animation:archive-stamp-pop .56s ease-out both;
+  }
+  body :is(#portfolio-mobile-navigation,.archive-entry) a.archive-badge:is(:hover,:focus-visible) .double-shape-inner{
+    transform-box:fill-box;transform-origin:center;
+    animation:archive-outline-ripple .56s ease-out both;
+  }
+}
+@keyframes archive-stamp-pop{
+  0%,100%{rotate:0deg;scale:1}
+  25%{rotate:4deg;scale:1.07 .94}
+  56%{rotate:-2deg;scale:.97 1.03}
+}
+@keyframes archive-outline-ripple{
+  0%,100%{scale:1}
+  42%{scale:.91}
+  72%{scale:1.025}
+}
 @media(prefers-reduced-motion:reduce){
   body :is(#portfolio-mobile-navigation,.archive-entry) a.archive-badge svg.archive-double-rosette-edge{transition:none!important}
 }
@@ -6737,31 +6755,12 @@ body :is(#portfolio-mobile-navigation,.archive-entry) a.archive-badge:is(:hover,
 </style>
 <style id="mobile-menu-marquee-footer">
 @media(max-width:991px){
-  body #hero .exact-user-hero-svg{
-    transform-origin:center;
-    scale:1.08;
-  }
-  #hero .exact-user-hero-svg > path:first-of-type{
+  #hero .exact-user-hero-svg > :is(path:first-of-type,.hero-intro,.hero-greeting){
     transform-box:fill-box;
     transform-origin:center;
-    scale:1 1.14;
   }
-  #hero .exact-user-hero-svg > :is(.hero-handwritten-arrow,.hero-intro,.hero-greeting){
-    transform-box:fill-box;
-    transform-origin:center;
-    scale:2.2;
-  }
-  #hero .exact-user-hero-svg > .hero-intro{
-    transform-origin:25% bottom;
-    translate:0 -3px;
-  }
-  #hero .exact-user-hero-svg > .hero-greeting{
-    transform-origin:right top;
-    translate:0 5px;
-  }
-  #hero .exact-user-hero-svg > .hero-handwritten-arrow{
-    scale:1.18;
-  }
+  #hero .exact-user-hero-svg > path:first-of-type{scale:1 1.08}
+  #hero .exact-user-hero-svg > :is(.hero-intro,.hero-greeting){scale:1.6}
 }
 body #hero.freshzero-hero{
   height:min(
@@ -6823,10 +6822,14 @@ body #work.case-marquee a.mini.real-mini img{
 }
 </style>
 <style id="case-study-pressed-state">
+body #cases.v54-cases{padding-bottom:24px!important}
+body #cases + .archive-entry{min-height:0!important;padding-bottom:22px!important}
+body #cases + .archive-entry + .post-archive-meet{padding-top:36px!important}
 @media(max-width:991px){
   body #work.case-marquee{padding-block:12px!important}
   body #cases.v54-cases{padding-top:15px!important;padding-bottom:12px!important}
-  body #cases + .archive-entry{min-height:0!important;padding-top:16px!important}
+  body #cases + .archive-entry{padding-top:16px!important}
+  body #cases + .archive-entry + .post-archive-meet{padding-top:18px!important}
 }
 body #cases .v54-case-row[data-case-page] > .v54-case-title{
   position:relative!important;z-index:30!important;
