@@ -5820,7 +5820,6 @@ body.show-llw-page main>.portfolio-top-row{display:flex!important;}
 }
 @media (min-width:992px) and (hover:hover) and (pointer:fine){
   body #cases .v54-case-row:hover > .v54-case-title{z-index:8!important;pointer-events:none}
-  body #cases .v54-case-row:hover .v215-case-name{background:var(--ink);box-shadow:0 0 0 4px var(--ink);border-radius:2px}
 }
 </style>
 <style id="portfolio-phone-layout">
@@ -6814,9 +6813,10 @@ body #cases .v54-case-row[data-case-page] .v54-case-title h3 .v215-case-name{
   color:var(--ink)!important;opacity:1!important;visibility:visible!important;
   transition:none!important;
 }
-body #cases .v54-case-row[data-case-page]:is(:hover,:focus-within,:active,[data-opening-case]) .v54-case-title h3 .v215-case-name{
-  background:var(--paper)!important;box-shadow:0 0 0 3px var(--paper)!important;
-  border-radius:2px;
+@media (min-width:992px) and (hover:hover) and (pointer:fine){
+  body #cases .v54-case-row[data-case-page]:hover:not(:active):not([data-opening-case]) .v54-case-title h3 .v215-case-name{
+    color:var(--paper)!important;
+  }
 }
 body #cases .v54-case-row[data-case-page] .v160-hover-image-wrapper{
   pointer-events:none!important;
