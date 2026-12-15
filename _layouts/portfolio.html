@@ -6758,7 +6758,7 @@ body :is(#portfolio-mobile-navigation,.archive-entry) a.archive-badge>span{
     transform-box:fill-box;
     scale:1.5;
   }
-  #hero .exact-user-hero-svg > .hero-intro{transform-origin:left bottom}
+  #hero .exact-user-hero-svg > .hero-intro{transform-origin:left bottom;translate:-5px -3px}
   #hero .exact-user-hero-svg > .hero-greeting{transform-origin:right top}
 
   body #hero .exact-user-hero-svg{
@@ -6878,6 +6878,20 @@ window.addEventListener('pageshow',()=>{
 <style id="mobile-archive-gallery">
 #archive .archive-mobile-home-outline{display:none!important}
 @media(max-width:850px){
+  body.show-archive-page main{padding-inline:0!important}
+  body.show-archive-page main:before{
+    position:static;display:block;width:100%;height:clamp(54px,12vw,76px);
+    border-right:0;border-bottom:1px solid var(--ink);
+    background-size:25% 76%;background-repeat:repeat-x;background-position:left center;
+  }
+  body.show-archive-page #archive .archive-flip-heading{
+    margin:18px 14px 8px!important;text-align:center!important;
+    font-size:clamp(23px,5.4vw,34px)!important;
+  }
+  body.show-archive-page #archive .archive-page-intro{
+    margin:0 auto 16px!important;padding-inline:14px;text-align:center;
+    font-size:clamp(14px,3.2vw,17px);
+  }
   body.show-archive-page #archive a.archive-return.home-rosette{
     width:90vw!important;height:clamp(54px,17vw,124px)!important;
     left:50%!important;right:auto!important;bottom:env(safe-area-inset-bottom,0px)!important;
