@@ -6873,5 +6873,38 @@ window.addEventListener('pageshow',()=>{
   document.querySelector('[data-opening-case]')?.removeAttribute('data-opening-case');
 });
 </script>
+<style id="mobile-archive-gallery">
+@media(max-width:850px){
+  body.show-archive-page #archive .archive-photo-grid{
+    display:grid!important;
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    columns:auto!important;
+    gap:5px!important;
+    padding:0 0 5px!important;
+  }
+  body.show-archive-page #archive .archive-photo-grid .archive-flip-card:nth-child(n){
+    margin:0!important;
+    height:auto!important;
+    aspect-ratio:1!important;
+  }
+  body.show-archive-page #archive .archive-photo-grid .archive-flip-card:nth-child(n) .archive-flip-inner,
+  body.show-archive-page #archive .archive-photo-grid .archive-flip-card:nth-child(n) .archive-photo-front{
+    height:100%!important;
+    aspect-ratio:auto!important;
+  }
+  body.show-archive-page #archive .archive-photo-grid .archive-flip-card:nth-child(n) .archive-photo-front img{
+    height:100%!important;
+    object-fit:cover!important;
+  }
+  body.show-archive-page #archive .archive-photo-grid .archive-flip-card:nth-child(n) .archive-photo-front:is(.brick-building-slideshow,.building-pair-slideshow,.apartment-complex-slideshow) img{
+    object-fit:contain!important;
+  }
+  body.show-archive-page #archive .archive-photo-grid .archive-photo-back{padding:10px!important}
+  body.show-archive-page #archive .archive-photo-grid .archive-photo-back strong{
+    font-size:clamp(12px,3vw,19px)!important;
+    overflow-wrap:anywhere;
+  }
+}
+</style>
 </body></html>
 
