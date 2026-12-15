@@ -6753,10 +6753,10 @@ body :is(#portfolio-mobile-navigation,.archive-entry) a.archive-badge>span{
 </style>
 <style id="mobile-menu-marquee-footer">
 @media(max-width:991px){
-  body #hero.freshzero-hero{margin-bottom:18px!important}
+  body #hero.freshzero-hero{margin-bottom:36px!important}
   #hero .exact-user-hero-svg > :is(.hero-intro,.hero-greeting){
     transform-box:fill-box;
-    scale:1.5;
+    scale:2.05;
   }
   #hero .exact-user-hero-svg > .hero-intro{transform-origin:left bottom;translate:-5px -3px}
   #hero .exact-user-hero-svg > .hero-greeting{transform-origin:right top}
@@ -6909,14 +6909,16 @@ window.addEventListener('pageshow',()=>{
   body.show-archive-page #archive .archive-photo-grid{
     display:grid!important;
     grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    grid-auto-rows:calc((100vw - 5px) / 2)!important;
     columns:auto!important;
     gap:5px!important;
     padding:0 0 calc(clamp(54px,17vw,124px) + env(safe-area-inset-bottom,0px))!important;
   }
   body.show-archive-page #archive .archive-photo-grid .archive-flip-card:nth-child(n){
     margin:0!important;
-    height:auto!important;
-    aspect-ratio:1!important;
+    height:100%!important;
+    min-height:0!important;
+    aspect-ratio:auto!important;
   }
   body.show-archive-page #archive .archive-photo-grid .archive-flip-card:nth-child(n) .archive-flip-inner,
   body.show-archive-page #archive .archive-photo-grid .archive-flip-card:nth-child(n) .archive-photo-front{
