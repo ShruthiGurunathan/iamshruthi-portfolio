@@ -6347,7 +6347,20 @@ document.addEventListener("DOMContentLoaded", function () {
 document.addEventListener('DOMContentLoaded',function(){
  const button=document.querySelector('.portfolio-back-to-top');
  if(!button)return;
- function update(){const visible=window.scrollY>Math.max(320,window.innerHeight*.65);button.classList.toggle('is-visible',visible);button.setAttribute('aria-hidden',String(!visible));button.tabIndex=visible?0:-1;}
+ const footer=document.querySelector('.clean-story-footer');
+ const row=button.closest('.portfolio-top-row');
+ function update(){
+   const visible=window.scrollY>Math.max(320,window.innerHeight*.65);
+   const bounds=footer?.getBoundingClientRect();
+   const clearance=bounds?.height&&bounds.bottom>0
+     ? Math.max(0,window.innerHeight-bounds.top+8)
+     : 0;
+   row?.style.setProperty('--story-footer-clearance',clearance+'px');
+   button.classList.toggle('is-visible',visible);
+   button.setAttribute('aria-hidden',String(!visible));
+   button.tabIndex=visible?0:-1;
+ }
+ if(footer)new ResizeObserver(update).observe(footer);
  window.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);update();
 });
 </script>
@@ -7004,6 +7017,26 @@ body .v190-small-screen-discipline span {font-size:min(2.88vw,15px)!important}
 body .clean-story-footer, body #lives-lived-well-page .llw-case-meet {padding-block:12px 0!important}
 @media(max-width:600px){
  body .clean-story-footer, body #lives-lived-well-page .llw-case-meet {padding-block:12px 8px!important}
+}
+</style>
+<style id="back-to-top-footer-clearance">
+body .portfolio-top-row{
+  bottom:max(24px,var(--story-footer-clearance,0px))!important;
+}
+@media(max-width:767px){
+  body .portfolio-top-row{
+    right:12px!important;
+    bottom:max(12px,var(--story-footer-clearance,0px))!important;
+  }
+  body a.portfolio-back-to-top{
+    min-height:44px;
+    padding:7px 11px!important;
+    gap:7px!important;
+    font-size:12px!important;
+  }
+  body a.portfolio-back-to-top .top-header-arrow{
+    width:15px!important;height:23px!important;
+  }
 }
 </style>
 </body></html>
