@@ -6069,13 +6069,20 @@ body.show-llw-page main>.portfolio-top-row{display:flex!important;}
   {%- assign video_markup = part | split: '&lt;/video&gt;' | first -%}
   &lt;video {{ video_markup | prepend: ' ' | replace: ' src=', ' data-case-src=' | lstrip }}&lt;/video&gt;{{ part | remove_first: video_markup | remove_first: '&lt;/video&gt;' }}
  {%- endif -%}
-{%- endfor -%}{% capture mobile_case_style %}{% include case-study-mobile.html %}{% if page.case_slug == 'trollect' %}
-<style>
+{%- endfor -%}{% capture mobile_case_style %}{% include case-study-mobile.html %}<style id="case-video-edges">
+html body .page-wrap video,
+html body .page-wrap :is(.health-walkthrough, .harmony-walkthrough, .trollect-walkthrough, .water-walkthrough) {
+ border: 0 !important;
+ box-shadow: none !important;
+ background-color: transparent !important;
+}
+
+/* Hide the dark edge pixels present in these source videos and posters. */
+.harmony-walkthrough video,
 .trollect-walkthrough video {
  clip-path: inset(0.4% 1% round var(--case-media-radius, 10px));
 }
 </style>
-{% endif %}
 <style id="shared-case-spacing">
 html body .case_study_pagination {
  box-sizing:border-box!important;
