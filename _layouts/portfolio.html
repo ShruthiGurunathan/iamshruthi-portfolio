@@ -6061,7 +6061,10 @@ body.show-llw-page main>.portfolio-top-row{display:flex!important;}
   {{- part | remove_first: reading_video | remove_first: '</video>' -}}
  {%- endif -%}
 {%- endfor -%}</article>{% endif %}<div class="case-load-status" style="padding:clamp(32px,8vw,120px) 6vw" hidden><p role="status"></p><button type="button" hidden>Try again</button></div><iframe id="llw-exact-page" title="{{ page.title | escape }}" scrolling="no"{% if page.case_slug %}{% assign case_frame = page.case_slug | prepend: "case-frames/" | append: ".html" %} data-published-case="{{ page.case_slug }}" srcdoc="{%- capture case_markup -%}{% include {{ case_frame }} %}{%- endcapture -%}
-{%- assign case_video_parts = case_markup | split: '&lt;video ' -%}
+{%- assign case_video_parts = case_markup
+  | replace: '&lt;svg width=&quot;fill&quot; height=&quot;auto&quot;', '&lt;svg'
+  | replace: '&lt;svg width=&quot;fill&quot;', '&lt;svg'
+  | split: '&lt;video ' -%}
 {%- for part in case_video_parts -%}
  {%- if forloop.first -%}
   {{- part -}}
