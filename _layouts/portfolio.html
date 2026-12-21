@@ -6135,6 +6135,14 @@ html body .page-wrap :is(.health-walkthrough, .harmony-walkthrough, .trollect-wa
 }
 </style>
 <style id="shared-case-spacing">
+@media(max-width:991px), (pointer:coarse){
+ html, body {
+  overflow-x:clip;
+  overscroll-behavior-x:none;
+  touch-action:pan-y pinch-zoom;
+ }
+}
+
 @media(min-width:600px){
  html body .page-wrap .case-study-hero {
   height:auto!important;
@@ -7236,6 +7244,16 @@ body .clean-story-footer, body #lives-lived-well-page .llw-case-meet {padding-bl
 @media(max-width:600px){
  body .clean-story-footer {padding-block:12px 0!important}
  body #lives-lived-well-page .llw-case-meet {padding-block:12px 8px!important}
+}
+</style>
+<style id="case-study-touch-scroll">
+@media(max-width:991px), (pointer:coarse){
+ html.case-view-js,
+ html.case-view-js body {
+  overflow-x:clip;
+  overscroll-behavior-x:none;
+  touch-action:pan-y pinch-zoom;
+ }
 }
 </style>
 <style id="back-to-top-footer-clearance">
