@@ -6147,7 +6147,7 @@ html body .page-wrap :is(.health-walkthrough, .harmony-walkthrough, .trollect-wa
  html body .page-wrap .case-study-hero {
   height:auto!important;
   min-height:0!important;
-  padding-block:clamp(88px,8vw,128px) clamp(26px,3vw,42px)!important;
+  padding-block:max(clamp(88px,8vw,128px),var(--case-header-clearance,0px)) clamp(26px,3vw,42px)!important;
  }
  html body .page-wrap .full-width-content > .health-opening-image {
   transform-origin:top center!important;
@@ -6156,7 +6156,7 @@ html body .page-wrap :is(.health-walkthrough, .harmony-walkthrough, .trollect-wa
 html.case-compact-landscape body .page-wrap .case-study-hero {
  height:auto!important;
  min-height:0!important;
- padding-block:56px 14px!important;
+ padding-block:max(56px,var(--case-header-clearance,0px)) 14px!important;
 }
 html.case-compact-landscape body .page-wrap .casestudy_arrow {
  height:48px!important;
@@ -6743,7 +6743,9 @@ function projectDocument(project, template, content){
  function link(original,slug,direction){return original.replace(/href="[^"]*"/,'href="'+caseUrl(slug).href+'"') .replace(/>$/,' data-portfolio-case="'+slug+'" aria-label="'+direction+' case study: '+projects[slug].title+'" title="'+direction+': '+projects[slug].title+'">');}
  return sharedCaseTemplate(activeSlug, template, content).replace(originalHeading,'<h1 class="display-large"><span class="display-large-alt_wrap">'+project.number+'</span>'+project.title+'</h1>').replace(originalTags,'<div class="discipline-tags"><div class="discipline-tags">'+project.tags.map(tag=>'<div class="tag">'+tag+'</div>').join('')+'</div></div>').replace(originalPreviousLink,link(originalPreviousLink,previous,'Previous')).replace(originalNextLink,link(originalNextLink,next,'Next'));
 }
-function syncTheme(){const doc=frame.contentDocument;if(!doc?.body)return;doc.documentElement.classList.toggle('case-compact-landscape',matchMedia('(orientation: landscape) and (max-height: 500px) and (max-width: 1024px)').matches);const theme=getComputedStyle(document.documentElement);for(const node of [doc.documentElement,doc.body]){for(const key of ['--paper','--ink','--line','--hover-accent'])node.style.setProperty(key,theme.getPropertyValue(key).trim(),'important');node.style.setProperty('--llw-vh',window.innerHeight/100+'px');}doc.body.style.setProperty('--_theme---background',theme.getPropertyValue('--paper').trim(),'important');doc.body.style.setProperty('--_theme---text',theme.getPropertyValue('--ink').trim(),'important');}
+function syncTheme(){const doc=frame.contentDocument;if(!doc?.body)return;const navigation=document.querySelector('header.nav');
+if(navigation)doc.documentElement.style.setProperty('--case-header-clearance',Math.ceil(navigation.getBoundingClientRect().height+8)+'px');
+doc.documentElement.classList.toggle('case-compact-landscape',matchMedia('(orientation: landscape) and (max-height: 500px) and (max-width: 1024px)').matches);const theme=getComputedStyle(document.documentElement);for(const node of [doc.documentElement,doc.body]){for(const key of ['--paper','--ink','--line','--hover-accent'])node.style.setProperty(key,theme.getPropertyValue(key).trim(),'important');node.style.setProperty('--llw-vh',window.innerHeight/100+'px');}doc.body.style.setProperty('--_theme---background',theme.getPropertyValue('--paper').trim(),'important');doc.body.style.setProperty('--_theme---text',theme.getPropertyValue('--ink').trim(),'important');}
 let preparingDocument;
 let caseVideoObserver;
 function revealCase() {
