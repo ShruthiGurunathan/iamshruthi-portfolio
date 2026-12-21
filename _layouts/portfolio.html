@@ -248,9 +248,17 @@
   background:repeating-conic-gradient(currentColor 0deg 1deg,transparent 1deg 4deg);
   -webkit-mask:radial-gradient(circle,transparent 0 52%,#000 53% 60%,transparent 61%);
   mask:radial-gradient(circle,transparent 0 52%,#000 53% 60%,transparent 61%);
+  pointer-events:none;
+}
+.orbit-rays svg{
+  transform-box:view-box;
+  transform-origin:50% 50%;
   animation:orbitSpin 13s linear infinite;
 }
-.orbit-link:nth-child(2) .orbit-rays{animation-direction:reverse;animation-duration:16s}
+.orbit-link:nth-child(2) .orbit-rays svg{animation-direction:reverse;animation-duration:16s}
+@media(prefers-reduced-motion:reduce){
+  .orbit-rays svg{animation:none;}
+}
 @keyframes orbitSpin{to{transform:rotate(360deg)}}
 
 /* Final line mirrors the giant reference footer, but with user's wording */
