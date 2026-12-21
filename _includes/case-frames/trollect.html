@@ -5899,21 +5899,10 @@ body :is(.body-copy-small,.body-copy-large){font-size:clamp(16px,1.2vw,19px)!imp
 &lt;section class=&quot;content-align-left&quot;&gt;&lt;div class=&quot;content-section health-section trollect-section&quot;&gt;&lt;div class=&quot;section-copy-wrap&quot;&gt;&lt;h2 class=&quot;display-medium&quot;&gt;&lt;span class=&quot;display-medium-alt_wrap&quot;&gt;03&lt;/span&gt;Rewards&lt;/h2&gt;&lt;div class=&quot;caption&quot;&gt;&lt;p class=&quot;body-copy-small&quot;&gt;A completed mission shows the points earned and what shoppers can redeem. We tied rewards to a confirmed return. Giving people the same reward for finding abandoned trolleys could encourage them to look for stray trolleys instead of returning their own.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;h3&gt;What I’d test next&lt;/h3&gt;&lt;p class=&quot;body-copy-small&quot;&gt;I’d test the full return in a real car park, focusing on whether shoppers can find the bay quickly, understand what the camera needs to capture and recover if verification fails.&lt;/p&gt;&lt;/div&gt;&lt;/section&gt;&lt;section aria-label=&quot;Prototype walkthrough&quot;&gt;
   &lt;figure class=&quot;trollect-walkthrough&quot;&gt;
     &lt;figcaption class=&quot;health-walkthrough-label&quot; id=&quot;trollect-walkthrough-label&quot;&gt;prototype walkthrough&lt;/figcaption&gt;
-    &lt;video aria-labelledby=&quot;trollect-walkthrough-label&quot; src=&quot;https://iamshruthi.com/assets/trollect/walkthrough.mp4&quot; poster=&quot;https://iamshruthi.com/assets/trollect/walkthrough-poster.webp&quot; width=&quot;540&quot; height=&quot;1152&quot; loop muted playsinline preload=&quot;metadata&quot;&gt;&lt;/video&gt;
+    &lt;video autoplay aria-labelledby=&quot;trollect-walkthrough-label&quot; src=&quot;https://iamshruthi.com/assets/trollect/walkthrough.mp4&quot; poster=&quot;https://iamshruthi.com/assets/trollect/walkthrough-poster.webp&quot; width=&quot;540&quot; height=&quot;1152&quot; loop muted playsinline preload=&quot;metadata&quot;&gt;&lt;/video&gt;
   &lt;/figure&gt;
 &lt;/section&gt;
-&lt;script&gt;
-(() =&gt; {
-  const video=document.querySelector('.trollect-walkthrough video');
-  if (!video || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  video.muted=true;
-  const observer=new IntersectionObserver(([entry])=&gt;{
-    if (entry.isIntersecting) video.play().catch(()=&gt;{});
-    else video.pause();
-  },{threshold:.15});
-  observer.observe(video);
-})();
-&lt;/script&gt;
+
 &lt;div class=&quot;case_study_pagination&quot;&gt;&lt;a href=&quot;https://iamshruthi.com/harmony-sync/&quot; class=&quot;next-case-study w-inline-block&quot; data-portfolio-case=&quot;harmony-sync&quot; aria-label=&quot;Previous case study: Harmony Sync&quot; title=&quot;Previous: Harmony Sync&quot;&gt;&lt;div class=&quot;looping-shape copy-circle w-embed&quot;&gt;&lt;svg width=&quot;166&quot; &quot; height=&quot;166&quot; viewbox=&quot;0 0 166 166&quot; fill=&quot;none&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;&gt;
 &lt;g clip-path=&quot;url(#clip0_888_12667)&quot;&gt;
 &lt;path d=&quot;M162.029 104.118C150.323 147.808 105.415 173.735 61.7257 162.028C18.036 150.322 -7.89119 105.414 3.81541 61.7248C15.522 18.0352 60.4293 -7.89205 104.119 3.81454C147.808 15.5212 173.736 60.4284 162.029 104.118ZM140.221 98.2746C148.701 66.6295 129.92 34.1026 98.2753 25.6233C66.6301 17.144 34.1026 35.9231 25.6233 67.5682C17.144 99.2133 35.9239 131.741 67.5691 140.22C99.2142 148.7 131.742 129.92 140.221 98.2746Z&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;0.623363&quot;&gt;&lt;/path&gt;
