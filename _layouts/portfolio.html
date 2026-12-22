@@ -21,9 +21,6 @@
 {% when 'trollect' %}
  {% assign page_description = 'Trollect is a mobile concept that makes returning a shopping trolley easier to start, finish and verify.' %}
  {% assign social_image = '/assets/media/c5560b393d9462eae896.webp' %}
-{% when 'nomad-nook' %}
- {% assign page_description = 'Nomad Nook is a mobile interface concept for discovering travel destinations.' %}
- {% assign social_image = '/assets/nomad-nook-cover.webp' %}
 {% endcase %}
 {% assign canonical_url = page.url | prepend: 'https://iamshruthi.com' %}
 {% assign social_image_url = social_image | prepend: 'https://iamshruthi.com' %}
@@ -6232,7 +6229,6 @@ html body .case_study_pagination {
  }
 }
 </style>
-{% if page.case_slug != 'nomad-nook' %}
 <template id="case-summary-template">
 <section class="case-summary" aria-label="Project summary">
 {% case page.case_slug %}
@@ -6263,7 +6259,6 @@ html body .case_study_pagination {
 {% endcase %}
 </section>
 </template>
-{% endif %}
 <script>
  document.addEventListener('DOMContentLoaded', () => {
    const summary = document.getElementById('case-summary-template');
@@ -6651,13 +6646,13 @@ body .clean-story-footer,#lives-lived-well-page .llw-case-meet{padding-block:12p
 </script>
 <script id="lives-lived-well-router">
 (()=>{const page=document.getElementById('lives-lived-well-page'),frame=document.getElementById('llw-exact-page');let requestedSlug=null, active=false, requestVersion=0;
-const projects={"department-of-health":{"title":"Department of Health","number":"01","tags":["Website Design","UI/UX","Interaction Design"]},"living-waters":{"title":"Living Waters","number":"02","tags":["Experience Design","Interaction Design","Prototyping"]},"nutripaw":{"title":"NutriPaw","number":"03","tags":["Product Design","Branding Design","Mobile Design"]},"lives-lived-well":{"title":"Lives Lived Well","number":"04","tags":["UX Research","Website Redesign","UI"]},"harmony-sync":{"title":"Harmony Sync","number":"05","tags":["UI Design","UX Research","Tablet Design"]},"trollect":{"title":"Trollect","number":"06","tags":["UX/UI","Behaviour Change","Mobile Design"]},"nomad-nook":{"title":"Nomad Nook","number":"03","tags":["Social Design","UI Design","UX Research"]}};
+const projects={"department-of-health":{"title":"Department of Health","number":"01","tags":["Website Design","UI/UX","Interaction Design"]},"living-waters":{"title":"Living Waters","number":"02","tags":["Experience Design","Interaction Design","Prototyping"]},"nutripaw":{"title":"NutriPaw","number":"03","tags":["Product Design","Branding Design","Mobile Design"]},"lives-lived-well":{"title":"Lives Lived Well","number":"04","tags":["UX Research","Website Redesign","UI"]},"harmony-sync":{"title":"Harmony Sync","number":"05","tags":["UI Design","UX Research","Tablet Design"]},"trollect":{"title":"Trollect","number":"06","tags":["UX/UI","Behaviour Change","Mobile Design"]}};
 const originalHeading="<h1 class=\"display-large\"><span class=\"display-large-alt_wrap\">01</span>Lives Lived Well</h1>",originalTags="<div class=\"discipline-tags\"><div class=\"discipline-tags\"><div class=\"tag\">UX/UI</div><div class=\"tag\">Website Design</div><div class=\"tag\">UX Research</div></div></div>";
 
 
 const originalPreviousLink="<a href=\"/work/uwgla\" class=\"next-case-study w-inline-block\">",originalNextLink="<a href=\"/work/labwc\" class=\"next-case-study w-inline-block\">";
 
-const projectOverviews={"nomad-nook": ["A travel app concept for exploring a destination from your phone.", "Nomad Nook is a social design project presented as a mobile travel experience.", "Travel discovery", "The project explores how a mobile interface can help people discover a destination.", "Mobile interface", "The cover shows the app in a phone mockup and gives a first look at the on-screen hierarchy.", "Visual direction", "The title and device mockup establish the travel concept and its visual identity."], "nutripaw": ["A mobile product concept for pet care.", "NutriPaw combines mobile product design with a brand identity built around caring for pets.", "Pet care", "The project explores how a pet-focused product can introduce itself clearly to its audience.", "Welcome screen", "The opening screen features a dog and introduces the product before people move into the app.", "Brand direction", "The mobile interface and cover use the same playful pet-focused visual language."], "harmony-sync": ["A karaoke interface redesigned for a vertical tablet.", "Harmony Sync explores how a karaoke interface can be presented on a portrait tablet.", "Karaoke experience", "The project focuses on the interface people use during a karaoke session.", "Tablet layout", "The portrait tablet format shapes the arrangement of the on-screen controls.", "Visual direction", "The project cover pairs the Harmony Sync mark with the tablet interface."], "trollect": ["A mobile concept that rewards people for returning shopping trolleys.", "Trollect explores how scanning, missions and rewards could encourage people to return stray trolleys.", "Return journey", "The home screen invites people to scan a trolley QR code to start a mission.", "Mission feedback", "The completion screen confirms the trolley return and shows the points earned.", "Rewards", "The home screen brings points, collected trolleys and available rewards together."]};
+const projectOverviews={"nutripaw": ["A mobile product concept for pet care.", "NutriPaw combines mobile product design with a brand identity built around caring for pets.", "Pet care", "The project explores how a pet-focused product can introduce itself clearly to its audience.", "Welcome screen", "The opening screen features a dog and introduces the product before people move into the app.", "Brand direction", "The mobile interface and cover use the same playful pet-focused visual language."], "harmony-sync": ["A karaoke interface redesigned for a vertical tablet.", "Harmony Sync explores how a karaoke interface can be presented on a portrait tablet.", "Karaoke experience", "The project focuses on the interface people use during a karaoke session.", "Tablet layout", "The portrait tablet format shapes the arrangement of the on-screen controls.", "Visual direction", "The project cover pairs the Harmony Sync mark with the tablet interface."], "trollect": ["A mobile concept that rewards people for returning shopping trolleys.", "Trollect explores how scanning, missions and rewards could encourage people to return stray trolleys.", "Return journey", "The home screen invites people to scan a trolley QR code to start a mission.", "Mission feedback", "The completion screen confirms the trolley return and shows the points earned.", "Rewards", "The home screen brings points, collected trolleys and available rewards together."]};
 
 
 function livingWatersContent() {
@@ -6803,7 +6798,7 @@ function sharedCaseTemplate(slug, template, content) {
 
 function projectDocument(project, template, content){
  const activeSlug = Object.keys(projects).find(slug => projects[slug] === project);
- const slugs = Object.keys(projects).filter(slug => slug !== 'nomad-nook');
+ const slugs = Object.keys(projects);
  const index = slugs.indexOf(activeSlug);
  const previous = slugs[(index < 0 ? slugs.length - 1 : index - 1 + slugs.length) % slugs.length];
  const next = slugs[(index + 1) % slugs.length];
