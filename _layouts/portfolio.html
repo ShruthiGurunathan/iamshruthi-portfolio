@@ -6135,6 +6135,17 @@ html body .page-wrap :is(.health-walkthrough, .harmony-walkthrough, .trollect-wa
 }
 </style>
 <style id="shared-case-spacing">
+.case-summary {
+ display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+ gap:clamp(18px,3vw,46px);margin:24px 6vw clamp(32px,5vw,72px);
+ padding-block:clamp(16px,2vw,28px);border-block:1px solid var(--line,currentColor);
+}
+.case-summary h2 {
+ margin:0 0 8px;font:italic 400 clamp(17px,1.5vw,23px)/1.2 "Xanh Mono",monospace;
+}
+.case-summary p {margin:0;font-size:clamp(15px,1.3vw,20px);line-height:1.45;}
+@media(max-width:767px){.case-summary{grid-template-columns:minmax(0,1fr);}}
+
 @media(max-width:991px), (pointer:coarse){
  html, body {
   overflow-x:clip;
@@ -6221,8 +6232,46 @@ html body .case_study_pagination {
  }
 }
 </style>
+{% if page.case_slug != 'nomad-nook' %}
+<template id="case-summary-template">
+<section class="case-summary" aria-label="Project summary">
+{% case page.case_slug %}
+{% when 'department-of-health' %}
+  <div><h2>My contribution</h2><p>I helped translate research with more than 10 users into clearer topic groups, a revised sitemap and responsive wireframes.</p></div>
+  <div><h2>Key design decision</h2><p>Card sorting informed the topic labels. We separated public and professional pathways and kept search visible alongside the regrouped navigation.</p></div>
+  <div><h2>Evidence and next steps</h2><p>Desktop and mobile testing exposed inconsistent hover and click behaviour and made menu visibility a priority. Comparing task completion against the original site is a next step.</p></div>
+{% when 'living-waters' %}
+  <div><h2>My contribution</h2><p>I helped develop the fountain concept, analysed prototype feedback and created storyboards and visuals for the proposed refinements.</p></div>
+  <div><h2>Key design decision</h2><p>The revised concept uses footprints and illuminated edges to show visitors where to stand, with more distinct responses to help them connect each pad to its effect.</p></div>
+  <div><h2>Evidence and next steps</h2><p>Joining others scored 5–6 out of 7 for ease, but one participant rated initial activation 3 out of 7. People enjoyed the shared lighting and had trouble identifying the sound from their own pad.</p></div>
+{% when 'nutripaw' %}
+  <div><h2>My contribution</h2><p>My contribution covered research, user flows, wireframes and UI prototyping.</p></div>
+  <div><h2>Key design decision</h2><p>Owners described losing track of treats during busy routines. I put a treat counter in the daily stats view so owners could log a treat as they gave it and see how many were left.</p></div>
+  <div><h2>Evidence and next steps</h2><p>Five respondents informed the concept. I’d test whether owners can log a treat quickly and return to log treats on later days.</p></div>
+{% when 'lives-lived-well' %}
+  <div><h2>My contribution</h2><p>I led information architecture, navigation restructuring and responsive wireframing within the team redesign.</p></div>
+  <div><h2>Key design decision</h2><p>We separated crisis help from ongoing support and explained self-referral above the form, before asking people to enter their details.</p></div>
+  <div><h2>Evidence and next steps</h2><p>Research surfaced uncertainty about what self-referral meant and where to start. Card sorting informed how we grouped services under Get Support.</p></div>
+{% when 'harmony-sync' %}
+  <div><h2>My contribution</h2><p>I designed the shared room tablet in our team project and iterated it through four Figma versions.</p></div>
+  <div><h2>Key design decision</h2><p>I added a visible queue position and an “I’m Ready” action so the next singer could tell when to take over.</p></div>
+  <div><h2>Evidence and next steps</h2><p>A five-participant heuristic review identified unclear queue position, performer readiness and onboarding. That feedback informed the handover controls and a short guide explaining each device’s role.</p></div>
+{% when 'trollect' %}
+  <div><h2>My contribution</h2><p>I designed the static prototype and helped develop the concept and team presentation.</p></div>
+  <div><h2>Key design decision</h2><p>We proposed photo verification at the return bay and tied points to a confirmed return. This connects the reward to completing the intended action.</p></div>
+  <div><h2>Evidence and next steps</h2><p>Our team interviewed 10 people and focused the concept on shoppers who still had a chance to return their trolley. I’d test bay finding, photo capture and recovery from a failed check in a real car park.</p></div>
+{% endcase %}
+</section>
+</template>
+{% endif %}
 <script>
- document.addEventListener('DOMContentLoaded', () => parent.postMessage({type: 'portfolio-case-dom-ready'}, parent.location.origin), {once:true});
+ document.addEventListener('DOMContentLoaded', () => {
+   const summary = document.getElementById('case-summary-template');
+   const cover = document.querySelector('.health-opening-image')?.closest('.full-width-content');
+   const hero = document.querySelector('.case-study-hero');
+   if (summary && (cover || hero)) (cover || hero).after(summary.content.cloneNode(true));
+   parent.postMessage({type: 'portfolio-case-dom-ready'}, parent.location.origin);
+ }, {once:true});
 </script>{% endcapture %}{{ mobile_case_style | escape }}"{% else %} style="display:none"{% endif %}></iframe><section aria-label="Nice to meet you" class="post-archive-meet llw-case-meet">
 <div class="post-archive-track"><span>it’s nice to meet you</span><div aria-hidden="true" class="brand-meet-icon-group"><i aria-hidden="true" class="brand-meet-icon approved-meet-icon approved-meet-icon-1"><svg aria-hidden="true" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><defs><mask height="512" id="llw-meet-shape-1" maskunits="userSpaceOnUse" width="512" x="0" y="0"><image height="512" href="assets/media/943c76dc8de65fa4cce8.webp" width="512" x="0" y="0"/></mask></defs><rect fill="currentColor" height="512" mask="url(#llw-meet-shape-1)" width="512" x="0" y="0"></rect></svg></i><i aria-hidden="true" class="brand-meet-icon approved-meet-icon approved-meet-icon-2"><svg aria-hidden="true" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><defs><mask height="512" id="llw-meet-shape-2" maskunits="userSpaceOnUse" width="512" x="0" y="0"><image height="512" href="assets/media/b850d3577f00b0ea99d9.webp" width="512" x="0" y="0"/></mask></defs><rect fill="currentColor" height="512" mask="url(#llw-meet-shape-2)" width="512" x="0" y="0"></rect></svg></i><i aria-hidden="true" class="brand-meet-icon approved-meet-icon approved-meet-icon-3"><svg aria-hidden="true" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><defs><mask height="512" id="llw-meet-shape-3" maskunits="userSpaceOnUse" width="512" x="0" y="0"><image height="512" href="assets/media/d99ff16fb13fc3c106f2.webp" width="512" x="0" y="0"/></mask></defs><rect fill="currentColor" height="512" mask="url(#llw-meet-shape-3)" width="512" x="0" y="0"></rect></svg></i><i aria-hidden="true" class="brand-meet-icon approved-meet-icon approved-meet-icon-4"><svg aria-hidden="true" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><defs><mask height="512" id="llw-meet-shape-4" maskunits="userSpaceOnUse" width="512" x="0" y="0"><image height="512" href="assets/media/ca7728dfe306e6676e04.webp" width="512" x="0" y="0"/></mask></defs><rect fill="currentColor" height="512" mask="url(#llw-meet-shape-4)" width="512" x="0" y="0"></rect></svg></i></div><span>it’s nice to meet you</span><div aria-hidden="true" class="brand-meet-icon-group"><i aria-hidden="true" class="brand-meet-icon approved-meet-icon approved-meet-icon-1"><svg aria-hidden="true" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><defs><mask height="512" id="llw-meet-shape-1" maskunits="userSpaceOnUse" width="512" x="0" y="0"><image height="512" href="assets/media/943c76dc8de65fa4cce8.webp" width="512" x="0" y="0"/></mask></defs><rect fill="currentColor" height="512" mask="url(#llw-meet-shape-1)" width="512" x="0" y="0"></rect></svg></i><i aria-hidden="true" class="brand-meet-icon approved-meet-icon approved-meet-icon-2"><svg aria-hidden="true" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><defs><mask height="512" id="llw-meet-shape-2" maskunits="userSpaceOnUse" width="512" x="0" y="0"><image height="512" href="assets/media/b850d3577f00b0ea99d9.webp" width="512" x="0" y="0"/></mask></defs><rect fill="currentColor" height="512" mask="url(#llw-meet-shape-2)" width="512" x="0" y="0"></rect></svg></i><i aria-hidden="true" class="brand-meet-icon approved-meet-icon approved-meet-icon-3"><svg aria-hidden="true" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><defs><mask height="512" id="llw-meet-shape-3" maskunits="userSpaceOnUse" width="512" x="0" y="0"><image height="512" href="assets/media/d99ff16fb13fc3c106f2.webp" width="512" x="0" y="0"/></mask></defs><rect fill="currentColor" height="512" mask="url(#llw-meet-shape-3)" width="512" x="0" y="0"></rect></svg></i><i aria-hidden="true" class="brand-meet-icon approved-meet-icon approved-meet-icon-4"><svg aria-hidden="true" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><defs><mask height="512" id="llw-meet-shape-4" maskunits="userSpaceOnUse" width="512" x="0" y="0"><image height="512" href="assets/media/ca7728dfe306e6676e04.webp" width="512" x="0" y="0"/></mask></defs><rect fill="currentColor" height="512" mask="url(#llw-meet-shape-4)" width="512" x="0" y="0"></rect></svg></i></div></div>
 </section></section></main><script>
