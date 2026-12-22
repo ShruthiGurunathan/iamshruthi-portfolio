@@ -30,7 +30,7 @@ fs.mkdirSync(frameDirectory, {recursive: true});
 
 function harmonyDocument(project, content, title) {
   const portfolio = read('assets/case-studies/harmony-wrapper.html');
-  const slugs = Object.keys(projects).filter(slug => slug !== 'nomad-nook');
+  const slugs = Object.keys(projects);
   const index = slugs.indexOf('harmony-sync');
   const pagination = template.slice(template.indexOf('<div class="case_study_pagination">'));
   const circles = [...pagination.matchAll(/<a [^>]*class="next-case-study[^"]*"[^>]*>([\s\S]*?)<\/a>/g)];
