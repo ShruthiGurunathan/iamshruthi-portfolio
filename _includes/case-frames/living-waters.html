@@ -1,7 +1,7 @@
 {%- capture footer_reference -%}{%- include case-frames/harmony-sync.html -%}{%- endcapture -%}
 {%- assign footer_start = '&lt;div class=&quot;case_study_pagination&quot;&gt;' -%}
 {%- assign footer_markup = footer_reference | split: footer_start | last | split: '&lt;/main&gt;' | first -%}
-{%- assign footer_markup = footer_markup | replace: 'lives-lived-well', 'department-of-health' | replace: 'Previous case study: Lives Lived Well', 'Previous case study: Department of Health' | replace: 'trollect', 'nutripaw' | replace: 'Next case study: Trollect', 'Next case study: NutriPaw' -%}
+{%- assign footer_markup = footer_markup | replace: 'living-waters', 'department-of-health' | replace: 'Previous case study: Living Waters', 'Previous case study: Department of Health' | replace: 'lives-lived-well', 'harmony-sync' | replace: 'Next case study: Lives Lived Well', 'Next case study: Harmony Sync' -%}
 {%- capture living_waters_frame -%}
 <!doctype html>
 <html lang="en">
