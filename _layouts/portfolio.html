@@ -6140,7 +6140,9 @@ html body .page-wrap :is(.health-walkthrough, .harmony-walkthrough, .trollect-wa
 .case-summary h2 {
  margin:0 0 8px;font:italic 400 clamp(17px,1.5vw,23px)/1.2 "Xanh Mono",monospace;
 }
-.case-summary p {margin:0;font-size:clamp(15px,1.3vw,20px);line-height:1.45;}
+.case-summary p {margin:0;font-size:clamp(16px,1.3vw,20px);line-height:1.5;font-weight:400;}
+.case-summary p + p {margin-top:.5em;}
+.case-summary strong {font-weight:700;}
 @media(max-width:767px){.case-summary{grid-template-columns:minmax(0,1fr);}}
 
 @media(max-width:991px), (pointer:coarse){
@@ -6235,27 +6237,27 @@ html body .case_study_pagination {
 {% when 'department-of-health' %}
   <div><h2>My contribution</h2><p>I helped translate research with more than 10 users into clearer topic groups, a revised sitemap and responsive wireframes.</p></div>
   <div><h2>Key design decision</h2><p>Card sorting informed the topic labels. We separated public and professional pathways and kept search visible alongside the regrouped navigation.</p></div>
-  <div><h2>Evidence and next steps</h2><p>Desktop and mobile testing exposed inconsistent hover and click behaviour and made menu visibility a priority. Comparing task completion against the original site is a next step.</p></div>
+  <div><h2>Evidence and next steps</h2><p><strong>Evidence:</strong> Desktop and mobile testing exposed inconsistent hover and click behaviour.</p><p><strong>Next:</strong> Compare navigation success and task completion against the original site.</p></div>
 {% when 'living-waters' %}
   <div><h2>My contribution</h2><p>I helped develop the fountain concept, analysed prototype feedback and created storyboards and visuals for the proposed refinements.</p></div>
   <div><h2>Key design decision</h2><p>The revised concept uses footprints and illuminated edges to show visitors where to stand, with more distinct responses to help them connect each pad to its effect.</p></div>
-  <div><h2>Evidence and next steps</h2><p>Joining others scored 5–6 out of 7 for ease, but one participant rated initial activation 3 out of 7. People enjoyed the shared lighting and had trouble identifying the sound from their own pad.</p></div>
+  <div><h2>Evidence and next steps</h2><p><strong>Evidence:</strong> Four people tested the pads. Joining others scored 5–6/7 for ease; one participant rated getting started 3/7.</p><p><strong>Next:</strong> Retest the proposed activation cues and sound feedback in a waterfront pilot.</p></div>
 {% when 'nutripaw' %}
   <div><h2>My contribution</h2><p>My contribution covered research, user flows, wireframes and UI prototyping.</p></div>
   <div><h2>Key design decision</h2><p>Owners described losing track of treats during busy routines. I put a treat counter in the daily stats view so owners could log a treat as they gave it and see how many were left.</p></div>
-  <div><h2>Evidence and next steps</h2><p>Five respondents informed the concept. I’d test whether owners can log a treat quickly and return to log treats on later days.</p></div>
+  <div><h2>Evidence and next steps</h2><p><strong>Evidence:</strong> Research with five respondents informed the treat-logging concept.</p><p><strong>Next:</strong> Test how quickly owners can log a treat, then measure whether they return on later days.</p></div>
 {% when 'lives-lived-well' %}
   <div><h2>My contribution</h2><p>I led information architecture, navigation restructuring and responsive wireframing within the team redesign.</p></div>
   <div><h2>Key design decision</h2><p>We separated crisis help from ongoing support and explained self-referral above the form, before asking people to enter their details.</p></div>
-  <div><h2>Evidence and next steps</h2><p>Research surfaced uncertainty about what self-referral meant and where to start. Card sorting informed how we grouped services under Get Support.</p></div>
+  <div><h2>Evidence and next steps</h2><p><strong>Evidence:</strong> Research revealed confusion about self-referral. Card sorting informed the service groupings.</p><p><strong>Next:</strong> Test whether people can find the right support and begin a referral without assistance.</p></div>
 {% when 'harmony-sync' %}
   <div><h2>My contribution</h2><p>I designed the shared room tablet in our team project and iterated it through four Figma versions.</p></div>
   <div><h2>Key design decision</h2><p>I added a visible queue position and an “I’m Ready” action so the next singer could tell when to take over.</p></div>
-  <div><h2>Evidence and next steps</h2><p>A five-participant heuristic review identified unclear queue position, performer readiness and onboarding. That feedback informed the handover controls and a short guide explaining each device’s role.</p></div>
+  <div><h2>Evidence and next steps</h2><p><strong>Evidence:</strong> Five reviewers identified six severity-1 and four severity-2 usability issues, guiding changes to the queue and onboarding.</p><p><strong>Next:</strong> Retest the revised handover to see whether singers can identify their turn and signal readiness without help.</p></div>
 {% when 'trollect' %}
   <div><h2>My contribution</h2><p>I designed the static prototype and helped develop the concept and team presentation.</p></div>
   <div><h2>Key design decision</h2><p>We proposed photo verification at the return bay and tied points to a confirmed return. This connects the reward to completing the intended action.</p></div>
-  <div><h2>Evidence and next steps</h2><p>Our team interviewed 10 people and focused the concept on shoppers who still had a chance to return their trolley. I’d test bay finding, photo capture and recovery from a failed check in a real car park.</p></div>
+  <div><h2>Evidence and next steps</h2><p><strong>Evidence:</strong> Ten interviews informed the team's focus on shoppers who still had a chance to return their trolley.</p><p><strong>Next:</strong> Test bay finding, photo verification and recovery from a failed check in a real car park.</p></div>
 {% endcase %}
 </section>
 </template>
@@ -6652,7 +6654,7 @@ const originalHeading="<h1 class=\"display-large\"><span class=\"display-large-a
 
 const originalPreviousLink="<a href=\"/work/uwgla\" class=\"next-case-study w-inline-block\">",originalNextLink="<a href=\"/work/labwc\" class=\"next-case-study w-inline-block\">";
 
-const projectOverviews={"nutripaw": ["A mobile product concept for pet care.", "NutriPaw combines mobile product design with a brand identity built around caring for pets.", "Pet care", "The project explores how a pet-focused product can introduce itself clearly to its audience.", "Welcome screen", "The opening screen features a dog and introduces the product before people move into the app.", "Brand direction", "The mobile interface and cover use the same playful pet-focused visual language."], "harmony-sync": ["A karaoke interface redesigned for a vertical tablet.", "Harmony Sync explores how a karaoke interface can be presented on a portrait tablet.", "Karaoke experience", "The project focuses on the interface people use during a karaoke session.", "Tablet layout", "The portrait tablet format shapes the arrangement of the on-screen controls.", "Visual direction", "The project cover pairs the Harmony Sync mark with the tablet interface."], "trollect": ["A mobile concept that rewards people for returning shopping trolleys.", "Trollect explores how scanning, missions and rewards could encourage people to return stray trolleys.", "Return journey", "The home screen invites people to scan a trolley QR code to start a mission.", "Mission feedback", "The completion screen confirms the trolley return and shows the points earned.", "Rewards", "The home screen brings points, collected trolleys and available rewards together."]};
+const projectOverviews={"nutripaw": ["A mobile product concept for pet care.", "NutriPaw combines mobile product design with a brand identity built around caring for pets.", "Pet care", "The project explores how a pet-focused product can introduce itself clearly to its audience.", "Welcome screen", "The opening screen features a dog and introduces the product before people move into the app.", "Brand direction", "The mobile interface and cover use the same playful pet-focused visual language."], "harmony-sync": ["A karaoke interface redesigned for a vertical tablet.", "Harmony Sync explores how a karaoke interface can be presented on a portrait tablet.", "Karaoke experience", "The project focuses on the interface people use during a karaoke session.", "Tablet layout", "The portrait tablet format shapes the arrangement of the on-screen controls.", "Visual direction", "The project cover pairs the Harmony Sync mark with the tablet interface."], "trollect": ["After unloading groceries, a distant or hard-to-find return bay can make returning a trolley feel like another chore.", "Trollect explores how scanning, missions and rewards could encourage people to return stray trolleys.", "Return journey", "The home screen invites people to scan a trolley QR code to start a mission.", "Mission feedback", "The completion screen confirms the trolley return and shows the points earned.", "Rewards", "The home screen brings points, collected trolleys and available rewards together."]};
 
 
 function livingWatersContent() {
@@ -6676,7 +6678,7 @@ function livingWatersContent() {
  return {
    labels,
    hero: `<img class="health-opening-image" src="${cover}" width="1440" height="970" alt="Living Waters interactive public installation concept at Sydney Fish Market">`,
-   subtitle: '<h2 class="subtitle">An interactive fountain for watching, playing and creating together at Sydney Fish Market.</h2>',
+   subtitle: '<h2 class="subtitle">How can the Sydney Fish Market waterfront encourage visitors to pause, take part and connect with others?</h2>',
    about: `<div class="content-align-right"><div class="copy-block">
      <h3 class="eyebrow">about</h3>
      <p class="body-copy-large">Living Waters is a team studio proposal for the Sydney Fish Market waterfront. I helped develop the concept and design rationale, analysed participant feedback, and created storyboards and visuals to explain the refined proposal.</p>
