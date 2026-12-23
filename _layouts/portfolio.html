@@ -167,7 +167,7 @@
   .hero-arrow-left{width:130px}.hero-arrow-right{width:135px}
 }
 </style>
-<style id="v9-josie-scale">
+<style id="v9-sgportfolio-scale">
 /* Nice-to-meet-you now sits BELOW archive */
 .post-archive-meet{
   overflow:hidden;
@@ -190,7 +190,7 @@
 .post-archive-track i{font:normal clamp(45px,6vw,92px)/1 "Xanh Mono",monospace}
 @keyframes postMeetMove{to{transform:translateX(-50%)}}
 
-/* About scale based on supplied Josie screenshot: smaller body text, generous width */
+
 .intro{
   padding:105px 10vw 70px!important;
   max-width:none!important;
@@ -214,7 +214,7 @@
 }
 
 /* Contact strip: same hierarchy as reference */
-.josie-contact{
+.sgportfolio-contact{
   min-height:370px;
   border-top:1px solid currentColor;
   border-bottom:1px solid currentColor;
@@ -282,7 +282,7 @@
 @keyframes storyMove{to{transform:translateX(-50%)}}
 
 @media(max-width:900px){
-  .josie-contact{grid-template-columns:1fr;gap:55px;text-align:center}
+  .sgportfolio-contact{grid-template-columns:1fr;gap:55px;text-align:center}
   .contact-personality{margin:auto}
   .contact-orbits{justify-content:center}
   .orbit-link{width:190px;height:190px}
@@ -302,7 +302,7 @@
 @media (pointer:fine){
   html,body,a,button,.project,.piece,.real-mini,.orbit-link{cursor:none!important}
   .cursor,.ring{display:none!important}
-  .josie-cursor{
+  .sgportfolio-cursor{
     position:fixed;
     left:0;top:0;
     width:34px;height:34px;
@@ -318,12 +318,12 @@
       opacity .15s ease;
     mix-blend-mode:normal;
   }
-  .josie-cursor.is-square{border-radius:0}
-  .josie-cursor.is-circle{border-radius:50%;width:42px;height:42px}
-  .josie-cursor.is-active{width:66px;height:66px;border-radius:50%;background:color-mix(in srgb,currentColor 7%,transparent)}
-  .josie-cursor.is-down{width:28px;height:28px}
+  .sgportfolio-cursor.is-square{border-radius:0}
+  .sgportfolio-cursor.is-circle{border-radius:50%;width:42px;height:42px}
+  .sgportfolio-cursor.is-active{width:66px;height:66px;border-radius:50%;background:color-mix(in srgb,currentColor 7%,transparent)}
+  .sgportfolio-cursor.is-down{width:28px;height:28px}
 }
-@media (pointer:coarse),(max-width:991px){.josie-cursor{display:none!important}}
+@media (pointer:coarse),(max-width:991px){.sgportfolio-cursor{display:none!important}}
 </style>
 <style id="v16-clean-replacement">
 /* ---------- HERO: arrows live OUTSIDE the name box ---------- */
@@ -587,10 +587,10 @@
   }
 }
 </style>
-<style id="v34-josie-geometry">
+<style id="v34-sgportfolio-geometry">
 /* Screenshot-matched top composition. Content remains Shruthi's. */
 
-/* NAV — same spatial proportions as the supplied Josie screenshot */
+
 .nav{
   height:176px!important;
   grid-template-columns:1fr auto 1fr!important;
@@ -676,14 +676,14 @@
   top:calc(100% + 31px)!important;
   font:italic clamp(23px,1.65vw,27px)/1 "Xanh Mono",monospace!important;
 }
-.josie-arrow-tip{
+.sgportfolio-arrow-tip{
   fill:currentColor!important;
   stroke:currentColor!important;
   stroke-width:.35!important;
 }
 
 /* Bottom discipline line exactly occupies the base of the hero. */
-.josie-discipline-rail{
+.sgportfolio-discipline-rail{
   position:absolute;
   left:38px;
   right:38px;
@@ -696,13 +696,13 @@
   text-transform:uppercase;
   white-space:nowrap;
 }
-.josie-discipline-rail i{
+.sgportfolio-discipline-rail i{
   position:relative;
   height:1px;
   background:currentColor;
   opacity:.78;
 }
-.josie-discipline-rail i::after{
+.sgportfolio-discipline-rail i::after{
   content:"";
   position:absolute;
   right:-1px;
@@ -733,14 +733,14 @@
   .fresh-left-arrow{width:118px!important;top:-42px!important}
   .fresh-right-arrow{width:115px!important}
   .fresh-meet{font-size:18px!important;top:calc(100% + 25px)!important}
-  .josie-discipline-rail{left:24px;right:24px;font-size:9px}
+  .sgportfolio-discipline-rail{left:24px;right:24px;font-size:9px}
 }
 @media(max-width:991px){
   .nav{height:86px!important;padding:0 20px!important}
   .nav .brand-logo{width:72px!important;height:78px!important;margin-top:3px!important;align-self:center!important}
   .nav .brand-logo img{width:72px!important;height:78px!important}
   .fresh-hero{height:auto!important;min-height:620px!important}
-  .josie-discipline-rail{display:none}
+  .sgportfolio-discipline-rail{display:none}
 }
 </style>
 <style id="v35-centered-hero-lockup">
@@ -753,8 +753,7 @@
     width:max-content!important;
   }
 
-  /* Shruthi's longer name needs a smaller type scale than Josie's
-     so the complete annotated composition occupies the same viewport width. */
+  
   .fresh-name strong{
     font-size:92px!important;
   }
@@ -788,7 +787,7 @@
   stroke-linecap:round!important;
   stroke-linejoin:round!important;
 }
-.v37-arrow-tip,.josie-arrow-tip,.closed-arrow-tip{
+.v37-arrow-tip,.sgportfolio-arrow-tip,.closed-arrow-tip{
   fill:currentColor!important;
   stroke:currentColor!important;
   stroke-width:.25!important;
@@ -841,7 +840,7 @@
 }
 
 /* The cursor that is actually visible on desktop. */
-.josie-cursor::after{
+.sgportfolio-cursor::after{
   content:"";
   position:absolute;
   left:50%;
@@ -869,7 +868,7 @@
 }
 </style>
 <style id="v41-reference-right-arrow">
-/* Right annotation redrawn from the supplied Josie close-up. */
+
 .fresh-right-arrow{
   width:126px!important;
   overflow:visible!important;
@@ -976,7 +975,7 @@
 }
 </style>
 <style id="v51-hero-position">
-/* Match Josie's desktop hero placement: same enlarged artwork, visually higher. */
+
 @media (min-width: 992px){
   .freshzero-lockup.exact-user-svg-lockup{
     left:50%!important;
@@ -995,7 +994,7 @@
   border-bottom:none!important;
 }
 
-/* Josie-style case-study section: one clean outline around each project row. */
+
 .case-studies{
   border-top:none!important;
 }
@@ -1041,7 +1040,7 @@
 }
 </style>
 <style id="v54-hero-and-case-layout">
-/* Josie's opening has more breathing room before the moving project strip. */
+
 @media(min-width:992px){
   .freshzero-hero{
     height:calc(100vh - 118px)!important;
@@ -1056,7 +1055,7 @@
   }
 }
 
-/* Case-study rows follow the supplied Josie reference. */
+
 .v54-cases{
   padding:72px 5.4vw 120px!important;
   border-top:0!important;
@@ -1292,7 +1291,7 @@
   }
 }
 </style>
-<style id="v78-josie-contrast-themes">
+<style id="v78-sgportfolio-contrast-themes">
 /* Fixed four scheme colours, always visible. */
 .swatches{
   border:2px solid var(--ink)!important;
@@ -1319,7 +1318,7 @@
 /* Entire site uses the active contrasting pair. */
 html,body,#top,header,main,footer,section,
 .nav,.hero,.freshzero-hero,.case-marquee,#cases,#about,
-.archive,.post-archive-meet,.josie-contact,.story-footer{
+.archive,.post-archive-meet,.sgportfolio-contact,.story-footer{
   background-color:var(--paper)!important;
   color:var(--ink)!important;
 }
@@ -1417,11 +1416,11 @@ html[data-active-theme="olive"]{--hover-accent:#c06b8d!important;} /* olive page
 html[data-active-theme="plum"]{--hover-accent:#a8c9d8!important;}  /* plum page -> pale blue hover */
 html[data-active-theme="blue"]{--hover-accent:#d6b56f!important;}  /* blue page -> warm gold hover */
 </style>
-<style id="v118-josie-reference-cursor">
+<style id="v118-sgportfolio-reference-cursor">
 @media (hover:hover) and (pointer:fine){
   html,body,a,button,[role="button"]{cursor:none!important;}
 
-  #josieCursor.josie-cursor{
+  #sgportfolioCursor.sgportfolio-cursor{
     position:fixed!important;
     left:0!important;
     top:0!important;
@@ -1434,12 +1433,12 @@ html[data-active-theme="blue"]{--hover-accent:#d6b56f!important;}  /* blue page 
     transform:none!important;
     transition:none!important;
   }
-  #josieCursor.josie-cursor::before,
-  #josieCursor.josie-cursor::after{display:none!important;}
+  #sgportfolioCursor.sgportfolio-cursor::before,
+  #sgportfolioCursor.sgportfolio-cursor::after{display:none!important;}
 
-  .josie-ref-small,
-  .josie-ref-default,
-  .josie-ref-hovered{
+  .sgportfolio-ref-small,
+  .sgportfolio-ref-default,
+  .sgportfolio-ref-hovered{
     position:fixed;
     left:0;
     top:0;
@@ -1450,8 +1449,8 @@ html[data-active-theme="blue"]{--hover-accent:#d6b56f!important;}  /* blue page 
     z-index:2147483647;
   }
 
-  /* Exact dimension visible in Josie's saved HTML. */
-  .josie-ref-small{
+  
+  .sgportfolio-ref-small{
     width:6px;
     height:6px;
     background:currentColor;
@@ -1460,7 +1459,7 @@ html[data-active-theme="blue"]{--hover-accent:#d6b56f!important;}  /* blue page 
   }
 
   /* Resting outer square. */
-  .josie-ref-default{
+  .sgportfolio-ref-default{
     width:38px;
     height:38px;
     border:2px solid currentColor;
@@ -1470,9 +1469,8 @@ html[data-active-theme="blue"]{--hover-accent:#d6b56f!important;}  /* blue page 
     opacity:1;
   }
 
-  /* Josie's saved HTML reports this hover layer at 35×35 before interaction.
-     We expand that layer into the circular hover treatment. */
-  .josie-ref-hovered{
+  
+  .sgportfolio-ref-hovered{
     width:35px;
     height:35px;
     border:2px solid currentColor;
@@ -1483,9 +1481,9 @@ html[data-active-theme="blue"]{--hover-accent:#d6b56f!important;}  /* blue page 
     transition:width .28s ease,height .28s ease,opacity .12s ease;
   }
 
-  body.josie-ref-is-hovering .josie-ref-default{opacity:0;}
-  body.josie-ref-is-hovering .josie-ref-small{opacity:0;}
-  body.josie-ref-is-hovering .josie-ref-hovered{
+  body.sgportfolio-ref-is-hovering .sgportfolio-ref-default{opacity:0;}
+  body.sgportfolio-ref-is-hovering .sgportfolio-ref-small{opacity:0;}
+  body.sgportfolio-ref-is-hovering .sgportfolio-ref-hovered{
     width:215px;
     height:215px;
     opacity:1;
@@ -1509,16 +1507,16 @@ html[data-active-theme="blue"]{--hover-accent:#d6b56f!important;}  /* blue page 
 </style>
 <style id="v132-cursor-visibility-fix">
 @media (hover:hover) and (pointer:fine){
-  #josieCursor{display:block!important;visibility:visible!important;opacity:1!important;}
-  .josie-ref-small,.josie-ref-default,.josie-ref-hovered{
+  #sgportfolioCursor{display:block!important;visibility:visible!important;opacity:1!important;}
+  .sgportfolio-ref-small,.sgportfolio-ref-default,.sgportfolio-ref-hovered{
     visibility:visible!important;
     z-index:2147483647!important;
   }
-  .josie-ref-small{opacity:1;}
-  .josie-ref-default{opacity:1;}
-  body.josie-ref-is-hovering .josie-ref-small{opacity:0!important;}
-  body.josie-ref-is-hovering .josie-ref-default{opacity:0!important;}
-  body.josie-ref-is-hovering .josie-ref-hovered{opacity:1!important;}
+  .sgportfolio-ref-small{opacity:1;}
+  .sgportfolio-ref-default{opacity:1;}
+  body.sgportfolio-ref-is-hovering .sgportfolio-ref-small{opacity:0!important;}
+  body.sgportfolio-ref-is-hovering .sgportfolio-ref-default{opacity:0!important;}
+  body.sgportfolio-ref-is-hovering .sgportfolio-ref-hovered{opacity:1!important;}
 }
 </style>
 <style id="v143-archive-svg">
@@ -1690,15 +1688,15 @@ html[data-active-theme="blue"]{--hover-accent:#d6b56f!important;}  /* blue page 
 </style>
 <style id="v167-case-study-cursor-only">
 @media (hover:hover) and (pointer:fine){
-  body.v167-over-case .josie-ref-hovered{
+  body.v167-over-case .sgportfolio-ref-hovered{
     opacity:0!important;
     visibility:hidden!important;
   }
-  body.v167-over-case .josie-ref-default{
+  body.v167-over-case .sgportfolio-ref-default{
     opacity:1!important;
     visibility:visible!important;
   }
-  body.v167-over-case .josie-ref-small{
+  body.v167-over-case .sgportfolio-ref-small{
     opacity:1!important;
     visibility:visible!important;
   }
@@ -1706,13 +1704,13 @@ html[data-active-theme="blue"]{--hover-accent:#d6b56f!important;}  /* blue page 
 </style>
 <style id="v168-case-study-small-square-only">
 @media (hover:hover) and (pointer:fine){
-  body.v167-over-case .josie-ref-hovered,
-  body.v167-over-case .josie-ref-default{
+  body.v167-over-case .sgportfolio-ref-hovered,
+  body.v167-over-case .sgportfolio-ref-default{
     opacity:0!important;
     visibility:hidden!important;
   }
 
-  body.v167-over-case .josie-ref-small{
+  body.v167-over-case .sgportfolio-ref-small{
     opacity:1!important;
     visibility:visible!important;
     display:block!important;
@@ -1744,7 +1742,7 @@ html[data-active-theme="blue"]{--hover-accent:#d6b56f!important;}  /* blue page 
 
 /* Existing large-circle hover states keep the small square in the centre. */
 @media (hover:hover) and (pointer:fine){
-  body.josie-ref-is-hovering:not(.v167-over-case):not(.v170-over-marquee) .josie-ref-small{
+  body.sgportfolio-ref-is-hovering:not(.v167-over-case):not(.v170-over-marquee) .sgportfolio-ref-small{
     opacity:1!important;
     visibility:visible!important;
     display:block!important;
@@ -1752,12 +1750,12 @@ html[data-active-theme="blue"]{--hover-accent:#d6b56f!important;}  /* blue page 
   }
 
   /* Marquee exception: show the regular outer square + small inner square only. */
-  body.v170-over-marquee .josie-ref-hovered{
+  body.v170-over-marquee .sgportfolio-ref-hovered{
     opacity:0!important;
     visibility:hidden!important;
   }
-  body.v170-over-marquee .josie-ref-default,
-  body.v170-over-marquee .josie-ref-small{
+  body.v170-over-marquee .sgportfolio-ref-default,
+  body.v170-over-marquee .sgportfolio-ref-small{
     opacity:1!important;
     visibility:visible!important;
     display:block!important;
@@ -1765,19 +1763,19 @@ html[data-active-theme="blue"]{--hover-accent:#d6b56f!important;}  /* blue page 
   }
 
   /* Case studies remain the previous exception: small square only. */
-  body.v167-over-case .josie-ref-hovered,
-  body.v167-over-case .josie-ref-default{
+  body.v167-over-case .sgportfolio-ref-hovered,
+  body.v167-over-case .sgportfolio-ref-default{
     opacity:0!important;
     visibility:hidden!important;
   }
-  body.v167-over-case .josie-ref-small{
+  body.v167-over-case .sgportfolio-ref-small{
     opacity:1!important;
     visibility:visible!important;
     display:block!important;
   }
 }
 </style>
-<style id="v174-josie-case-alignment">
+<style id="v174-sgportfolio-case-alignment">
 @media (min-width:801px){
   #cases .v54-case-row{
     display:grid!important;
@@ -1916,7 +1914,7 @@ html[data-active-theme="blue"]{--hover-accent:#d6b56f!important;}  /* blue page 
   box-shadow:none!important;
 }
 </style>
-<style id="v178-compact-josie-case-rows">
+<style id="v178-compact-sgportfolio-case-rows">
 @media (min-width:1101px){
   #cases .v54-case-row{
     min-height:0!important;
@@ -2525,7 +2523,7 @@ img,svg{max-width:100%;}
   }
 
   /* This is the actual desktop discipline rail. Keep it, just make it smaller. */
-  .josie-discipline-rail{
+  .sgportfolio-discipline-rail{
     display:grid!important;
     visibility:visible!important;
     opacity:1!important;
@@ -2648,7 +2646,7 @@ img,svg{max-width:100%;}
     top:44%!important;
   }
 
-  .josie-discipline-rail{
+  .sgportfolio-discipline-rail{
     left:18px!important;
     right:18px!important;
     bottom:16px!important;
@@ -2656,7 +2654,7 @@ img,svg{max-width:100%;}
     font-size:clamp(6px,1.65vw,9px)!important;
   }
 
-  .josie-discipline-rail i::after{
+  .sgportfolio-discipline-rail i::after{
     border-left-width:3px!important;
     border-top-width:1.5px!important;
     border-bottom-width:1.5px!important;
@@ -2767,7 +2765,7 @@ img,svg{max-width:100%;}
   }
 
   /* Hide any older responsive rail so there is exactly one visible row. */
-  .freshzero-hero .josie-discipline-rail{
+  .freshzero-hero .sgportfolio-discipline-rail{
     display:none!important;
   }
 }
@@ -2785,9 +2783,9 @@ img,svg{max-width:100%;}
   }
 }
 </style>
-<style id="v191-josie-smooth-menu-motion">
+<style id="v191-sgportfolio-smooth-menu-motion">
 @media (max-width:991px){
-  /* Longer Josie-style hamburger */
+  
   .nav .hamb{
     width:92px!important;
     min-width:92px!important;
@@ -4219,7 +4217,7 @@ html,body{
   }
 }
 </style>
-<style id="v219-clean-josie-case-heading">
+<style id="v219-clean-sgportfolio-case-heading">
 /* ONE authoritative case-study heading system. */
 #cases .v54-case-row{
   align-items:center!important;
@@ -4283,7 +4281,7 @@ html,body{
   letter-spacing:inherit!important;
 }
 
-/* Scale Josie's same relationship rather than switching alignment models. */
+
 @media (min-width:992px) and (max-width:1199px){
   #cases .v54-case-title h3{
     gap:clamp(18px,2.25vw,27px)!important;
@@ -4301,13 +4299,8 @@ html,body{
   }
 }
 </style>
-<style id="v220-match-josie-number-line">
-/*
-  Match the supplied Josie screenshot:
-  - numeral and title share the SAME font-size and line box
-  - numeral is a thin condensed-looking sans, not a serif
-  - both have the same visible top/bottom alignment
-*/
+<style id="v220-match-sgportfolio-number-line">
+
 #cases .v54-case-title h3{
   display:flex!important;
   flex-direction:row!important;
@@ -4350,8 +4343,8 @@ html,body{
   }
 }
 </style>
-<style id="v221-josie-number-font">
-/* Josie's source loads Xanh Mono; use it for the inline case-study numerals. */
+<style id="v221-sgportfolio-number-font">
+
 #cases .v54-case-title h3 .v54-case-num{
   font-family:"Xanh Mono",monospace!important;
   font-style:normal!important;
@@ -4664,7 +4657,7 @@ html,body{
  }
 }
 </style><style id="brand-meet-large-reference-scale-v2">
-/* Josie's marquee pairs tall, full-size decorative motifs with the type. */
+
 .post-archive-track .brand-meet-icon-group{
  display:inline-flex!important;align-items:center!important;justify-content:center!important;
  flex:0 0 auto!important;gap:clamp(6px,.8vw,18px)!important;
@@ -4791,8 +4784,8 @@ section.now .now-scaled-content{display:flex;align-items:center;justify-content:
 
 <style id="personality-single-consistent-style">
 /* One typography rule: Xanh Mono with a gentle eight-degree slant. */
-.josie-contact .contact-personality { max-width:760px !important; text-align:left !important; }
-.josie-contact .contact-personality p.traits.traits-natural {
+.sgportfolio-contact .contact-personality { max-width:760px !important; text-align:left !important; }
+.sgportfolio-contact .contact-personality p.traits.traits-natural {
  display:block !important; width:100% !important; max-width:760px !important;
  font-family:"Xanh Mono",monospace !important;
  font-style:normal !important; font-synthesis:none !important;
@@ -4801,35 +4794,35 @@ section.now .now-scaled-content{display:flex;align-items:center;justify-content:
  white-space:normal !important; overflow-wrap:normal !important;
  margin:0 0 30px !important; transform:skewX(-8deg) !important; transform-origin:left center !important;
 }
-.josie-contact .contact-personality p.traits.traits-natural .trait-plus {
+.sgportfolio-contact .contact-personality p.traits.traits-natural .trait-plus {
  display:inline !important; font-family:neue-haas-grotesk-display,sans-serif !important;
  font-size:.68em !important; font-style:normal !important; font-weight:400 !important;
  letter-spacing:0 !important; vertical-align:.08em !important;
  margin:0 !important; padding:0 !important;
 }
-@media(max-width:850px){.josie-contact .contact-personality {max-width:100% !important;}}
-@media(max-width:600px){.josie-contact .contact-personality p.traits.traits-natural{font-size:16px !important;}}
+@media(max-width:850px){.sgportfolio-contact .contact-personality {max-width:100% !important;}}
+@media(max-width:600px){.sgportfolio-contact .contact-personality p.traits.traits-natural{font-size:16px !important;}}
 </style><style id="xanh-mono-embedded">@font-face{font-family:"Xanh Mono";font-style:normal;font-weight:400;font-display:swap;src:url(/assets/media/1e6182c74b6c0149277d.ttf) format("truetype");}</style><style id="xanh-reference-italic">
 @font-face{font-family:"Xanh Mono";font-style:italic;font-weight:400;font-display:swap;src:url(assets/media/3aa6b644deb964b908d5.ttf) format("truetype");}
-.josie-contact .contact-personality p.traits.traits-natural{
+.sgportfolio-contact .contact-personality p.traits.traits-natural{
 font-family:"Xanh Mono",monospace!important;font-style:italic!important;font-weight:400!important;
 font-size:18px!important;line-height:1.18!important;letter-spacing:0!important;word-spacing:0!important;
 transform:none!important;
 }
-.josie-contact .contact-personality p.traits.traits-natural .trait-plus{font-family:"Xanh Mono",monospace!important;font-style:normal!important;font-size:.68em!important;vertical-align:.08em!important;}
-.josie-contact .orbit-link b{font-family:"Xanh Mono",monospace!important;font-style:italic!important;font-weight:400!important;letter-spacing:.12em!important;transform:none!important;}
-@media(max-width:600px){.josie-contact .contact-personality p.traits.traits-natural{font-size:16px!important;}}
-</style><style id="location-normal-weight">.josie-contact .contact-personality p.location-line{font-weight:400!important;font-style:normal!important;}</style><style id="story-xanh-mono">.clean-story-footer .clean-story-text,.clean-story-footer .clean-story-text *{font-family:"Xanh Mono",monospace!important;font-style:italic!important;font-weight:400!important;}</style><style id="contact-reference-spacing">
-.josie-contact{min-height:0!important;padding:36px 6vw!important;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)!important;gap:4vw!important;}
-.josie-contact .contact-personality p.location-line{font-family:neue-haas-grotesk-display,sans-serif!important;font-weight:300!important;font-style:normal!important;line-height:1.35!important;}
-.josie-contact .contact-personality p.traits.traits-natural{margin-bottom:26px!important;}
-.josie-contact .contact-orbits{gap:30px!important;justify-content:space-between!important;align-items:center!important;}
-.josie-contact .orbit-link{width:clamp(170px,16.5vw,270px)!important;height:auto!important;aspect-ratio:1!important;min-width:0!important;}
-.josie-contact .orbit-rays{background:none!important;mask:none!important;-webkit-mask:none!important;border-radius:0!important;}
-.josie-contact .orbit-rays svg{display:block;width:100%;height:100%;overflow:visible;}
-.josie-contact .orbit-link b{font-size:clamp(21px,1.9vw,34px)!important;}
-@media(max-width:900px){.josie-contact{grid-template-columns:1fr!important;gap:24px!important;padding:28px 6vw!important;}.josie-contact .contact-orbits{justify-content:center!important;gap:30px!important;}.josie-contact .orbit-link{width:180px!important;}}
-@media(max-width:480px){.josie-contact .orbit-link{width:140px!important;}.josie-contact .contact-orbits{gap:20px!important;}}
+.sgportfolio-contact .contact-personality p.traits.traits-natural .trait-plus{font-family:"Xanh Mono",monospace!important;font-style:normal!important;font-size:.68em!important;vertical-align:.08em!important;}
+.sgportfolio-contact .orbit-link b{font-family:"Xanh Mono",monospace!important;font-style:italic!important;font-weight:400!important;letter-spacing:.12em!important;transform:none!important;}
+@media(max-width:600px){.sgportfolio-contact .contact-personality p.traits.traits-natural{font-size:16px!important;}}
+</style><style id="location-normal-weight">.sgportfolio-contact .contact-personality p.location-line{font-weight:400!important;font-style:normal!important;}</style><style id="story-xanh-mono">.clean-story-footer .clean-story-text,.clean-story-footer .clean-story-text *{font-family:"Xanh Mono",monospace!important;font-style:italic!important;font-weight:400!important;}</style><style id="contact-reference-spacing">
+.sgportfolio-contact{min-height:0!important;padding:36px 6vw!important;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)!important;gap:4vw!important;}
+.sgportfolio-contact .contact-personality p.location-line{font-family:neue-haas-grotesk-display,sans-serif!important;font-weight:300!important;font-style:normal!important;line-height:1.35!important;}
+.sgportfolio-contact .contact-personality p.traits.traits-natural{margin-bottom:26px!important;}
+.sgportfolio-contact .contact-orbits{gap:30px!important;justify-content:space-between!important;align-items:center!important;}
+.sgportfolio-contact .orbit-link{width:clamp(170px,16.5vw,270px)!important;height:auto!important;aspect-ratio:1!important;min-width:0!important;}
+.sgportfolio-contact .orbit-rays{background:none!important;mask:none!important;-webkit-mask:none!important;border-radius:0!important;}
+.sgportfolio-contact .orbit-rays svg{display:block;width:100%;height:100%;overflow:visible;}
+.sgportfolio-contact .orbit-link b{font-size:clamp(21px,1.9vw,34px)!important;}
+@media(max-width:900px){.sgportfolio-contact{grid-template-columns:1fr!important;gap:24px!important;padding:28px 6vw!important;}.sgportfolio-contact .contact-orbits{justify-content:center!important;gap:30px!important;}.sgportfolio-contact .orbit-link{width:180px!important;}}
+@media(max-width:480px){.sgportfolio-contact .orbit-link{width:140px!important;}.sgportfolio-contact .contact-orbits{gap:20px!important;}}
 </style><style id="story-reference-composition">
 .clean-story-footer{display:grid!important;grid-template-columns:minmax(0,1fr) 12.2vw!important;align-items:center!important;column-gap:3vw!important;width:100%!important;height:18.3vw!important;min-height:0!important;padding:0 .6vw 0 0!important;overflow:hidden!important;position:relative!important;border-top:1px solid currentColor!important;}
 .clean-story-footer>.story-responsive-inner{display:contents!important;}
@@ -4837,21 +4830,21 @@ transform:none!important;
 .clean-story-footer .clean-story-icons{display:flex!important;align-items:center!important;justify-content:flex-end!important;width:100%!important;height:100%!important;position:relative!important;transform:none!important;overflow:visible!important;}
 .clean-story-footer .clean-story-icons .story-icon-theme-mask{position:relative!important;inset:auto!important;width:12.2vw!important;height:16.2vw!important;max-width:100%!important;max-height:92%!important;aspect-ratio:154/185!important;flex:none!important;margin:0!important;transform:none!important;}
 </style><style id="crisp-icon-fitted-orbit-labels">
-.josie-contact .orbit-link{container-type:inline-size;}
-.josie-contact .orbit-link b{font-size:12cqw!important;letter-spacing:.08em!important;white-space:nowrap!important;line-height:1!important;}
-.josie-contact .orbit-link:nth-child(2) b{font-size:10cqw!important;}
-</style><style id="story-natural-spacing">.clean-story-footer .clean-story-text{font-size:9.15vw!important;letter-spacing:0!important;word-spacing:0!important;transform:none!important;margin-left:0!important;line-height:1.15!important;}.clean-story-footer .clean-story-text *{letter-spacing:inherit!important;}</style><style id="traits-plus-size">.josie-contact .contact-personality p.traits.traits-natural .trait-plus{font-size:1em!important;vertical-align:baseline!important;line-height:inherit!important;}</style><style id="story-proportions-for-full-phrase">
+.sgportfolio-contact .orbit-link{container-type:inline-size;}
+.sgportfolio-contact .orbit-link b{font-size:12cqw!important;letter-spacing:.08em!important;white-space:nowrap!important;line-height:1!important;}
+.sgportfolio-contact .orbit-link:nth-child(2) b{font-size:10cqw!important;}
+</style><style id="story-natural-spacing">.clean-story-footer .clean-story-text{font-size:9.15vw!important;letter-spacing:0!important;word-spacing:0!important;transform:none!important;margin-left:0!important;line-height:1.15!important;}.clean-story-footer .clean-story-text *{letter-spacing:inherit!important;}</style><style id="traits-plus-size">.sgportfolio-contact .contact-personality p.traits.traits-natural .trait-plus{font-size:1em!important;vertical-align:baseline!important;line-height:inherit!important;}</style><style id="story-proportions-for-full-phrase">
 .clean-story-footer{height:12.8vw!important;grid-template-columns:minmax(0,1fr) 10vw!important;column-gap:5vw!important;padding:0 .6vw 0 0!important;}
 .clean-story-footer .clean-story-text{font-size:9.25vw!important;line-height:1!important;letter-spacing:0!important;word-spacing:0!important;transform:none!important;margin:0!important;}
 .clean-story-footer .clean-story-icons .story-icon-theme-mask{width:10vw!important;height:12vw!important;max-height:94%!important;}
 </style><style id="hero-group-centered">.freshzero-lockup.exact-user-svg-lockup{left:50%!important;top:50%!important;transform:translate(-50%,-50%)!important;transform-origin:center!important;}</style><style id="story-larger-text">.clean-story-footer{height:14vw!important;grid-template-columns:minmax(0,1fr) 9vw!important;column-gap:1vw!important;padding-right:.4vw!important;}.clean-story-footer .clean-story-text{font-size:9.9vw!important;letter-spacing:0!important;transform:none!important;}.clean-story-footer .clean-story-icons .story-icon-theme-mask{width:9vw!important;height:11vw!important;}</style><link rel="icon" type="image/svg+xml" sizes="any" href="{{ '/favicon.svg' | relative_url }}"/><style id="balanced-footer-final">.clean-story-footer{height:12.5vw!important;grid-template-columns:minmax(0,1fr) 12vw!important;column-gap:2vw!important;padding:0 .5vw 0 0!important;}.clean-story-footer .clean-story-text{font-size:9.4vw!important;line-height:1!important;letter-spacing:0!important;word-spacing:0!important;transform:none!important;}.clean-story-footer .clean-story-icons .story-icon-theme-mask{width:10vw!important;height:12vw!important;max-height:96%!important;}</style><style id="requested-xanh-typography">
-.freshzero-rail span,.v190-small-screen-discipline span,.josie-discipline-rail span{font-family:"Xanh Mono",monospace!important;font-style:italic!important;font-weight:400!important;}
+.freshzero-rail span,.v190-small-screen-discipline span,.sgportfolio-discipline-rail span{font-family:"Xanh Mono",monospace!important;font-style:italic!important;font-weight:400!important;}
 .post-archive-meet .post-archive-track>span,.meet-line-track>span{font-family:"Xanh Mono",monospace!important;font-style:italic!important;font-weight:400!important;}
 #cases .v54-case-tags span{font-family:"Xanh Mono",monospace!important;font-style:italic!important;font-weight:400!important;}
 </style><style id="discipline-explicit-italic">
 #hero .freshzero-rail,#hero .freshzero-rail span,body .v190-small-screen-discipline,body .v190-small-screen-discipline span{font-family:"Xanh Mono",monospace!important;font-style:italic!important;font-weight:400!important;}
 #hero .freshzero-rail span,body .v190-small-screen-discipline span{display:inline-block!important;transform:skewX(-5deg)!important;}
-</style><style id="about-josie-reference">
+</style><style id="about-sgportfolio-reference">
 section#about.intro{padding:5vw 10vw 4vw!important;min-height:0!important;}
 section#about.intro .intro-copy{width:100%!important;max-width:none!important;margin:0!important;text-align:left!important;}
 section#about.intro .intro-copy p{font-family:neue-haas-grotesk-display,sans-serif!important;font-size:clamp(17px,1.42vw,30px)!important;font-weight:300!important;font-style:normal!important;line-height:1.25!important;letter-spacing:-.025em!important;margin:0 0 1.65vw!important;}
@@ -6072,7 +6065,7 @@ body.show-llw-page main>.portfolio-top-row{display:flex!important;}
 <div class="archive-return-row"><a href="#home" class="archive-badge" aria-label="Take me home">{{ archive_badge_art | replace: '>archive</span>', '>take me<br>home</span>' }}</a></div>
 </section>
 <section class="now"><div><div aria-label="Spinning vinyl record, Ashwagandha by Humbe" class="record playing-vinyl" role="img"><span class="vinyl-label"><img alt="" draggable="false" src="assets/media/1bd04cbc1028b72c3ed0.webp"/></span></div><p><small>currently listening to</small><strong>Ashwagandha</strong><span class="now-artist">Humbe</span><button class="music-play-button" type="button" aria-label="Play Ashwagandha by Humbe" aria-pressed="false" title="Play Ashwagandha"><svg aria-hidden="true" viewBox="0 0 12 14"><path d="M1 1L11 7L1 13Z" fill="currentColor"/></svg><span>Play</span></button></p></div><div><div class="book current-book-cover"><img alt="Rosarita by Anita Desai, book cover" src="assets/media/f958a73fd19b56e28a0c.webp"/></div><p><small>currently reading</small><strong>Rosarita</strong><span class="now-artist">Anita Desai</span></p></div></section>
-<section class="josie-contact" id="contact">
+<section class="sgportfolio-contact" id="contact">
 <div class="contact-personality">
 <p class="traits traits-natural">style curator<span aria-hidden="true" class="trait-plus">+</span>globe trotter<span aria-hidden="true" class="trait-plus">+</span>jewellery creator<span aria-hidden="true" class="trait-plus">+</span>unconventional listener<span aria-hidden="true" class="trait-plus">+</span>book reader<span aria-hidden="true" class="trait-plus">+</span>yoga lover<span aria-hidden="true" class="trait-plus">+</span>scotch drinker<span aria-hidden="true" class="trait-plus">+</span>big thinker<span aria-hidden="true" class="trait-plus">+</span>daydreamer<span aria-hidden="true" class="trait-plus">+</span>veggie eater<span aria-hidden="true" class="trait-plus">+</span>salsa dancer<span aria-hidden="true" class="trait-plus">+</span>jazz junkie<span aria-hidden="true" class="trait-plus">+</span>sentimental soul</p>
 <p class="location-line">Living, learning and creating in Sydney, Australia.</p>
@@ -6273,13 +6266,13 @@ html body .case_study_pagination {
 </section></section></main><script>
 const themes={terra:['#f3f0e8','#b5440e'],olive:['#4f552f','#e7c58e'],blue:['#243f55','#b8d8e8'],plum:['#6b3f58','#ead9df']};document.querySelectorAll('[data-theme]').forEach(b=>b.onclick=()=>{const t=themes[b.dataset.theme];document.documentElement.style.setProperty('--paper',t[0]);document.documentElement.style.setProperty('--ink',t[1]);document.documentElement.style.setProperty('--line',t[1]+'66')});const h=document.querySelector('.hamb'),m=document.querySelector('.mobile');h.onclick=()=>m.classList.toggle('open');m.querySelectorAll('a').forEach(a=>a.onclick=()=>m.classList.remove('open'));if(matchMedia('(pointer:fine)').matches){const c=document.querySelector('.cursor'),r=document.querySelector('.ring');if(c&&r){let mx=innerWidth/2,my=innerHeight/2,rx=mx,ry=my;addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;c.style.left=mx+'px';c.style.top=my+'px'});(function follow(){rx+=(mx-rx)*.14;ry+=(my-ry)*.14;r.style.left=rx+'px';r.style.top=ry+'px';requestAnimationFrame(follow)})();document.querySelectorAll('a,button,.project,.piece').forEach(x=>{x.onmouseenter=()=>r.classList.add('big');x.onmouseleave=()=>r.classList.remove('big')})}}
 </script>
-<div class="josie-cursor is-square" id="josieCursor"></div>
+<div class="sgportfolio-cursor is-square" id="sgportfolioCursor"></div>
 <script id="v12-cursor-js">
 (() => {
- const c=document.getElementById('josieCursor');
+ const c=document.getElementById('sgportfolioCursor');
  if(!c || !matchMedia('(pointer:fine)').matches) return;
  let mx=innerWidth/2,my=innerHeight/2,cx=mx,cy=my;
- const circularSelector='.case-marquee,.real-mini,.project,.image-art,.archive,.piece,.post-archive-meet,.orbit-link,.josie-contact,.story-footer';
+ const circularSelector='.case-marquee,.real-mini,.project,.image-art,.archive,.piece,.post-archive-meet,.orbit-link,.sgportfolio-contact,.story-footer';
  const interactiveSelector='a,button:not(.archive-flip-card),[role="button"],.real-mini,.project,.piece,.orbit-link,.v54-case-row';
  addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;c.style.opacity='1'});
  addEventListener('mouseleave',()=>c.style.opacity='0');
@@ -6320,24 +6313,24 @@ document.addEventListener('DOMContentLoaded',()=>{
   if(active) setTheme(active.dataset.theme);
 })();
 </script>
-<script id="v118-josie-reference-cursor-js">
+<script id="v118-sgportfolio-reference-cursor-js">
 (()=>{
   if(!matchMedia('(hover:hover) and (pointer:fine)').matches) return;
 
-  const old=document.getElementById('josieCursor');
+  const old=document.getElementById('sgportfolioCursor');
   if(!old) return;
 
-  let small=old.querySelector('.josie-ref-small');
-  let normal=old.querySelector('.josie-ref-default');
-  let hovered=old.querySelector('.josie-ref-hovered');
+  let small=old.querySelector('.sgportfolio-ref-small');
+  let normal=old.querySelector('.sgportfolio-ref-default');
+  let hovered=old.querySelector('.sgportfolio-ref-hovered');
 
   if(!small){
     small=document.createElement('div');
-    small.className='josie-ref-small';
+    small.className='sgportfolio-ref-small';
     normal=document.createElement('div');
-    normal.className='josie-ref-default';
+    normal.className='sgportfolio-ref-default';
     hovered=document.createElement('div');
-    hovered.className='josie-ref-hovered';
+    hovered.className='sgportfolio-ref-hovered';
     old.append(small,normal,hovered);
   }
 
@@ -6395,12 +6388,12 @@ document.addEventListener('DOMContentLoaded',()=>{
 
   const interactive='a,button:not(.archive-flip-card),[role="button"],.real-mini,.project,.piece,.orbit-link,.v54-case-row';
   document.addEventListener('mouseover',e=>{
-    document.body.classList.toggle('josie-ref-is-hovering',!!e.target.closest(interactive));
+    document.body.classList.toggle('sgportfolio-ref-is-hovering',!!e.target.closest(interactive));
   });
   document.addEventListener('mouseout',e=>{
     const from=e.target.closest?.(interactive);
     const to=e.relatedTarget?.closest?.(interactive);
-    if(from && !to) document.body.classList.remove('josie-ref-is-hovering');
+    if(from && !to) document.body.classList.remove('sgportfolio-ref-is-hovering');
   });
 })();
 </script>
@@ -6651,7 +6644,7 @@ const projects={"department-of-health":{"title":"Department of Health","number":
 const originalHeading="<h1 class=\"display-large\"><span class=\"display-large-alt_wrap\">01</span>Lives Lived Well</h1>",originalTags="<div class=\"discipline-tags\"><div class=\"discipline-tags\"><div class=\"tag\">UX/UI</div><div class=\"tag\">Website Design</div><div class=\"tag\">UX Research</div></div></div>";
 
 
-const originalPreviousLink="<a href=\"/work/uwgla\" class=\"next-case-study w-inline-block\">",originalNextLink="<a href=\"/work/labwc\" class=\"next-case-study w-inline-block\">";
+const originalPreviousLink="<a href=\"/department-of-health/\" class=\"next-case-study w-inline-block\">",originalNextLink="<a href=\"/living-waters/\" class=\"next-case-study w-inline-block\">";
 
 const projectOverviews={"nutripaw": ["A mobile product concept for pet care.", "NutriPaw combines mobile product design with a brand identity built around caring for pets.", "Pet care", "The project explores how a pet-focused product can introduce itself clearly to its audience.", "Welcome screen", "The opening screen features a dog and introduces the product before people move into the app.", "Brand direction", "The mobile interface and cover use the same playful pet-focused visual language."], "harmony-sync": ["A karaoke interface redesigned for a vertical tablet.", "Harmony Sync explores how a karaoke interface can be presented on a portrait tablet.", "Karaoke experience", "The project focuses on the interface people use during a karaoke session.", "Tablet layout", "The portrait tablet format shapes the arrangement of the on-screen controls.", "Visual direction", "The project cover pairs the Harmony Sync mark with the tablet interface."], "trollect": ["After unloading groceries, a distant or hard-to-find return bay can make returning a trolley feel like another chore.", "Trollect explores how scanning, missions and rewards could encourage people to return stray trolleys.", "Return journey", "The home screen invites people to scan a trolley QR code to start a mission.", "Mission feedback", "The completion screen confirms the trolley return and shows the points earned.", "Rewards", "The home screen brings points, collected trolleys and available rewards together."]};
 
@@ -6976,7 +6969,7 @@ window.addEventListener('message',e=>{if(e.source!==frame.contentWindow)return;i
 
 // Feed the existing home-page cursor controller, including its hover and press states.
 const cursorProxy=document.createElement('span');cursorProxy.id='llw-pointer-proxy';cursorProxy.hidden=true;cursorProxy.setAttribute('aria-hidden','true');document.body.append(cursorProxy);
-window.addEventListener('message',e=>{if(e.source!==frame.contentWindow||e.data?.type!=='llw-portfolio-pointer'||!active)return;const d=e.data;if(!['mousemove','mouseover','mousedown','mouseup'].includes(d.event)||!Number.isFinite(d.x)||!Number.isFinite(d.y))return;document.body.classList.remove('v167-over-case');const rect=frame.getBoundingClientRect();cursorProxy.className=d.circular?'llw-pointer-proxy image-art':'llw-pointer-proxy';if(d.interactive)cursorProxy.setAttribute('role','button');else cursorProxy.removeAttribute('role');const options={bubbles:true,clientX:rect.left+d.x,clientY:rect.top+d.y,button:d.button||0,buttons:d.buttons||0,view:window};cursorProxy.dispatchEvent(new MouseEvent(d.event,options));if(d.event==='mousemove')cursorProxy.dispatchEvent(new MouseEvent('mouseover',options));document.body.classList.toggle('josie-ref-is-hovering',!!d.interactive);});
+window.addEventListener('message',e=>{if(e.source!==frame.contentWindow||e.data?.type!=='llw-portfolio-pointer'||!active)return;const d=e.data;if(!['mousemove','mouseover','mousedown','mouseup'].includes(d.event)||!Number.isFinite(d.x)||!Number.isFinite(d.y))return;document.body.classList.remove('v167-over-case');const rect=frame.getBoundingClientRect();cursorProxy.className=d.circular?'llw-pointer-proxy image-art':'llw-pointer-proxy';if(d.interactive)cursorProxy.setAttribute('role','button');else cursorProxy.removeAttribute('role');const options={bubbles:true,clientX:rect.left+d.x,clientY:rect.top+d.y,button:d.button||0,buttons:d.buttons||0,view:window};cursorProxy.dispatchEvent(new MouseEvent(d.event,options));if(d.event==='mousemove')cursorProxy.dispatchEvent(new MouseEvent('mouseover',options));document.body.classList.toggle('sgportfolio-ref-is-hovering',!!d.interactive);});
 
 window.addEventListener('hashchange',()=>requestAnimationFrame(route));route();})();
 </script><style id="trollect-uncropped-marquee">.case-marquee .real-mini:has(img[alt="Trollect case study"]){width:max-content!important;height:auto!important;overflow:visible!important;clip-path:none!important;background:transparent!important}.case-marquee .real-mini img[alt="Trollect case study"]{display:block!important;width:auto!important;max-width:none!important;max-height:none!important;aspect-ratio:auto!important;object-fit:contain!important;clip-path:none!important}</style><style id="shared-archive-badge">
