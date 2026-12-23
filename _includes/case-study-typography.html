@@ -31,7 +31,7 @@
       --case-title: clamp(42px, 8vw, 130px);
       --case-section-title: clamp(28px, 4.5vw, 88px);
       --case-subheading: clamp(24px, 3vw, 36px);
-      --case-body: clamp(16px, 1.2vw, 19px);
+      --case-body: clamp(17px, 1.2vw, 19px);
     }
     body .page-wrap .case-study-hero h1 {
       font-family: var(--case-type) !important;
@@ -59,8 +59,15 @@
       margin-block: 0 0.45em !important;
     }
     body .page-wrap :is(.body-copy-small, .body-copy-large, .caption > p, .harmony-detail p) {
-      font: 300 var(--case-body)/1.45 var(--case-type) !important;
+      font: 400 var(--case-body)/1.5 var(--case-type) !important;
       letter-spacing: normal !important;
+    }
+    /* Give dense research diagrams more room while keeping the existing paired layout. */
+    @media (min-width: 992px) {
+      body .page-wrap .health-architecture-intro,
+      body .page-wrap .water-map:has(img[alt^="Original project concept map"]) {
+        grid-template-columns: minmax(0, 3fr) minmax(0, 2fr) !important;
+      }
     }
     body .page-wrap .health-panel-title {
       font: 700 clamp(13px, 1vw, 15px)/1.25 var(--case-type) !important;
