@@ -7047,13 +7047,20 @@ body #hero .exact-user-hero-svg{transform:translateX(-1.738%)}
   stroke-linejoin:round;
 }
 #hero .hero-mobile-intro-arrow{display:none}
+/* Enlarge only the two existing SVG text groups; keep the name and arrow geometry intact. */
+#hero .exact-user-hero-svg > :is(.hero-intro,.hero-greeting){
+  transform-box:fill-box;
+  scale:1.2;
+}
+#hero .exact-user-hero-svg > .hero-intro{transform-origin:right bottom}
+#hero .exact-user-hero-svg > .hero-greeting{transform-origin:right top}
 @media(max-width:991px){
   #hero .hero-handwritten-arrow:first-of-type{display:none}
   #hero .hero-mobile-intro-arrow{display:inline}
   body #hero.freshzero-hero{margin-bottom:36px!important}
   #hero .exact-user-hero-svg > :is(.hero-intro,.hero-greeting){
     transform-box:fill-box;
-    scale:2.05;
+    scale:2.2;
   }
   #hero .exact-user-hero-svg > .hero-intro{transform-origin:left bottom;translate:-5px -6px}
   #hero .exact-user-hero-svg > .hero-greeting{transform-origin:right top}
