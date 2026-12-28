@@ -1630,6 +1630,11 @@ html[data-active-theme="blue"]{--hover-accent:#d6b56f!important;}  /* blue page 
     transition:opacity .12s ease,transform .18s ease,visibility 0s linear .13s!important;
   }
 
+  /* Trollect has a taller source aspect ratio; match the other previews’ visual height without cropping. */
+  #cases .v54-case-row[data-case-page="trollect"] .v160-hover-image-wrapper{
+    width:min(437px,30.25vw)!important;
+  }
+
   /* No forced square and no cover crop: every project's complete source artwork is shown. */
   #cases .v160-hover-image{
     display:block!important;
